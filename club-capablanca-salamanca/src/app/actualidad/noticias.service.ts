@@ -8,6 +8,25 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 5,
+      slug: 'xxxii-torneo-santa-teresa-avila-2026-capablanca',
+      titulo: 'Tres jugadores del Capablanca participan en el XXXII Torneo de Santa Teresa en Ávila',
+      extracto: 'Miguel Gosálvez, José Ramón Martín y Luis Martín Mateos viajaron a Ávila para disfrutar de una jornada de ajedrez.',
+      contenido: [
+        'El 7 de noviembre de 2026, Miguel Gosálvez, José Ramón Martín y Luis Martín Mateos se desplazaron a Ávila para participar en el XXXII Torneo de Santa Teresa, Memorial Félix García Ares. Los tres compañeros disfrutaron de un gran día alrededor de los tableros.',
+        'La competición se disputó a nueve rondas, con un ritmo de 10 minutos más 3 segundos por jugada. Según la clasificación publicada en Info64, Luis terminó en el puesto 33 con 5 puntos; Miguel, en el 88 con 3 puntos; y José Ramón, en el 91 con 2,5 puntos.',
+        'Más allá de la clasificación, fue una ocasión para compartir la afición por el ajedrez fuera de Salamanca. ¡Gracias a los tres por representar al Capablanca en Ávila!'
+      ],
+      fecha: '7 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Info64 · XXXII Torneo de Santa Teresa, Memorial Félix García Ares',
+      fuenteUrl: 'https://info64.org/xxxii-torneo-de-santa-teresa-memorial-felix-garcia-ares',
+      etiquetas: ['Ajedrez', 'Ávila', 'Torneos', '2026'],
+      imagenes: [
+        { url: 'assets/img/blog-XXXII-torneo-santa-teresa/miguel-luis-joseramon.jpeg', textoAlternativo: 'Miguel Gosálvez, Luis Martín Mateos y José Ramón Martín juntos en Ávila', pie: 'Miguel, Luis y José Ramón durante su visita a Ávila.' }
+      ]
+    },
+    {
       id: 4,
       slug: 'torneo-equipos-salamanca-2026-ronda-1-capablanca-galledrez',
       titulo: 'El Capablanca empata 2-2 con Galledrez en la primera ronda por equipos',
