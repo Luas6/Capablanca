@@ -8,6 +8,29 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 6,
+      slug: 'luis-martin-campeon-ix-festival-salamanca-blitz-2026',
+      titulo: 'Luis Martín Mateos gana el blitz del IX Festival Internacional de Ajedrez de Salamanca',
+      extracto: 'Luis se proclamó campeón con 6 puntos en 7 rondas en una jornada que reunió a cinco jugadores del Capablanca.',
+      contenido: [
+        'Luis Martín Mateos se proclamó vencedor del torneo blitz del IX Festival Internacional de Ajedrez Salamanca Cuna del Ajedrez Moderno, disputado el 13 de noviembre de 2026. Sumó 6 puntos en 7 rondas.',
+        'La jornada comenzó para nuestros compañeros en el Centro Internacional del Español, donde estuvieron presentes viendo el torneo magistral. Después se trasladaron al Centro Gallego para disputar el torneo blitz, a un ritmo de 3 minutos más 2 segundos por jugada.',
+        'El Capablanca contó con una amplia participación: junto a Luis jugaron Marcos Terrero Calles, José Ramón Martín Álvarez, Saúl Matías Jiménez y Javier Ángel Sánchez Martín.',
+        '¡Enhorabuena a Luis por la victoria y gracias a los cinco por compartir esta jornada de ajedrez en Salamanca!'
+      ],
+      fecha: '13 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Info64 · Clasificación del IX Festival Internacional de Ajedrez Salamanca (blitz)',
+      fuenteUrl: 'https://info64.org/ix-festival-internacional-de-ajedrez-salamanca-cuna-del-ajedrez-moderno-blitz/standings',
+      etiquetas: ['Ajedrez', 'Salamanca', 'Blitz', '2026'],
+      imagenes: [
+        { url: 'assets/img/blog-ix-festival-internacional-blitz/LuisTrofeoCampeon.jpeg', textoAlternativo: 'Luis Martín Mateos con su premio tras ganar el torneo blitz', pie: 'Luis Martín Mateos, campeón del torneo blitz.', vertical: true },
+        { url: 'assets/img/blog-ix-festival-internacional-blitz/Marcos.jpeg', textoAlternativo: 'Marcos Terrero ante el tablero durante el torneo', pie: 'Marcos Terrero, uno de los cinco representantes del Capablanca.', vertical: true },
+        { url: 'assets/img/blog-ix-festival-internacional-blitz/Javier.jpeg', textoAlternativo: 'Javier Ángel Sánchez Martín durante una partida', pie: 'Javier Ángel, durante el torneo blitz.', vertical: true },
+        { url: 'assets/img/blog-ix-festival-internacional-blitz/JoseRamon.jpeg', textoAlternativo: 'José Ramón Martín Álvarez jugando una partida', pie: 'José Ramón, ante el tablero.', vertical: true }
+      ]
+    },
+    {
       id: 5,
       slug: 'xxxii-torneo-santa-teresa-avila-2026-capablanca',
       titulo: 'Tres jugadores del Capablanca participan en el XXXII Torneo de Santa Teresa en Ávila',
