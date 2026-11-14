@@ -25,6 +25,7 @@ export class NoticiasService {
       etiquetas: ['Ajedrez', 'Salamanca', 'Blitz', '2026'],
       imagenes: [
         { url: 'assets/img/blog-ix-festival-internacional-blitz/LuisTrofeoCampeon.jpeg', textoAlternativo: 'Luis Martín Mateos con su premio tras ganar el torneo blitz', pie: 'Luis Martín Mateos, campeón del torneo blitz.', vertical: true },
+        { url: 'assets/img/blog-ix-festival-internacional-blitz/Luis.jpeg', textoAlternativo: 'Luis Martín Mateos junto al tablero durante el torneo blitz', pie: 'Luis Martín Mateos, antes de una partida.', vertical: true },
         { url: 'assets/img/blog-ix-festival-internacional-blitz/Marcos.jpeg', textoAlternativo: 'Marcos Terrero ante el tablero durante el torneo', pie: 'Marcos Terrero, uno de los cinco representantes del Capablanca.', vertical: true },
         { url: 'assets/img/blog-ix-festival-internacional-blitz/Javier.jpeg', textoAlternativo: 'Javier Ángel Sánchez Martín durante una partida', pie: 'Javier Ángel, durante el torneo blitz.', vertical: true },
         { url: 'assets/img/blog-ix-festival-internacional-blitz/JoseRamon.jpeg', textoAlternativo: 'José Ramón Martín Álvarez jugando una partida', pie: 'José Ramón, ante el tablero.', vertical: true }
