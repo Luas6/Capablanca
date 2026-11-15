@@ -1,61 +1,170 @@
-<section class="seccion container">
-    <header class="my-4">
-        <h1 class="text-center">El Club</h1>
+<!-- ============ CABECERA ============ -->
+<section class="club-hero">
+  <div class="club-hero__tramado" aria-hidden="true"></div>
+  <span class="club-hero__pieza" aria-hidden="true">&#9822;</span>
+  <span class="pieza-lateral pieza-lateral--izquierda" data-pieza data-lado="izquierda" aria-hidden="true">&#9821;</span>
+  <span class="pieza-lateral pieza-lateral--derecha" data-pieza data-lado="derecha" aria-hidden="true">&#9820;</span>
+
+  <div class="container club-hero__contenido">
+    <p class="club-hero__etiqueta animar-entrada">Salamanca · España</p>
+    <h1 class="club-hero__titulo animar-entrada animar-entrada--1">El Club</h1>
+    <div class="ornamento club-hero__ornamento animar-entrada animar-entrada--2">
+      <span class="ornamento__pieza"></span>
+    </div>
+    <p class="club-hero__texto animar-entrada animar-entrada--3">
+      Somos el Club de Ajedrez Capablanca Salamanca. Promovemos el ajedrez en toda la
+      provincia, con un ambiente cercano para jugadores de todas las edades y niveles.
+    </p>
+    <div class="club-hero__acciones animar-entrada animar-entrada--4">
+      <a class="btn-capablanca btn-capablanca--claro" routerLink="/actualidad">Ver la actualidad</a>
+      <a class="btn-capablanca btn-capablanca--dorado" routerLink="/homenaje-a-capablanca">Homenaje a Capablanca</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUIÉNES SOMOS ============ -->
+<section class="seccion seccion-quienes">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-12 col-lg-6" data-revelar="izquierda">
+        <figure class="cartel-club">
+          <img src="assets/img/CartelVintage.webp"
+               alt="Cartel vintage del Club de Ajedrez Capablanca Salamanca con la figura de José Raúl Capablanca"
+               width="1456" height="1080" loading="lazy" decoding="async">
+        </figure>
+      </div>
+
+      <div class="col-12 col-lg-6" data-revelar>
+        <p class="texto-etiqueta">Quiénes somos</p>
+        <h2 class="titulo-club">Ajedrez en Salamanca, para todos</h2>
+        <div class="filete-club"><span></span></div>
+
+        <p class="club-texto">
+          Somos un club de ajedrez ubicado en Salamanca. Nos dedicamos a promover el ajedrez
+          en toda la provincia, difundiendo la práctica de este noble deporte mental a todos
+          los interesados.
+        </p>
+        <p class="club-texto">
+          Fomentamos el aprendizaje, la competencia sana y el desarrollo estratégico en un
+          ambiente acogedor para jugadores de todas las edades y niveles, desde principiantes
+          hasta jugadores avanzados.
+        </p>
+
+        <ul class="lista-valores">
+          <li>Aprendizaje y desarrollo estratégico</li>
+          <li>Competición sana en la provincia y fuera de ella</li>
+          <li>Un ambiente cercano y familiar</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PILARES ============ -->
+<section class="seccion seccion--marfil seccion-pilares">
+  <span class="pieza-lateral pieza-lateral--izquierda" data-pieza data-lado="izquierda" aria-hidden="true">&#9822;</span>
+  <span class="pieza-lateral pieza-lateral--derecha" data-pieza data-lado="derecha" aria-hidden="true">&#9823;</span>
+  <div class="container">
+    <h2 class="titulo-seccion">Lo que nos mueve</h2>
+    <div class="ornamento"><span class="ornamento__pieza"></span></div>
+    <p class="subtitulo-seccion">
+      Tres ideas que explican cómo entendemos el ajedrez en el Capablanca.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <article class="pilar-club" data-revelar>
+          <img class="pilar-club__icono" src="assets/img/icons/problema.svg" alt="" aria-hidden="true">
+          <h3 class="pilar-club__titulo">Aprendizaje</h3>
+          <p class="pilar-club__texto">
+            Creemos en el ajedrez como herramienta educativa: cada partida es una ocasión
+            para aprender, razonar y mejorar.
+          </p>
+        </article>
+      </div>
+      <div class="col-12 col-md-4">
+        <article class="pilar-club" data-revelar>
+          <img class="pilar-club__icono" src="assets/img/icons/battle.svg" alt="" aria-hidden="true">
+          <h3 class="pilar-club__titulo">Competición</h3>
+          <p class="pilar-club__texto">
+            Nuestros jugadores participan en torneos por equipos e individuales, dentro y
+            fuera de la provincia.
+          </p>
+        </article>
+      </div>
+      <div class="col-12 col-md-4">
+        <article class="pilar-club" data-revelar>
+          <img class="pilar-club__icono" src="assets/img/icons/trofeo.svg" alt="" aria-hidden="true">
+          <h3 class="pilar-club__titulo">Comunidad</h3>
+          <p class="pilar-club__texto">
+            Un punto de encuentro para aficionados de todas las edades, donde compartir
+            tablero, café y buenas partidas.
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EL CLUB EN LA ACTUALIDAD ============ -->
+<section class="seccion seccion-actualidad-club">
+  <span class="pieza-lateral pieza-lateral--izquierda" data-pieza data-lado="izquierda" aria-hidden="true">&#9819;</span>
+  <span class="pieza-lateral pieza-lateral--derecha" data-pieza data-lado="derecha" aria-hidden="true">&#9818;</span>
+  <div class="container">
+    <header class="text-center">
+      <p class="texto-etiqueta">El club en los medios</p>
+      <h2 class="titulo-seccion">El club, en la actualidad</h2>
+      <div class="ornamento"><span class="ornamento__pieza"></span></div>
+      <p class="subtitulo-seccion">
+        Algunas de las crónicas y logros más recientes de nuestros jugadores.
+      </p>
     </header>
 
-    <div class="row justify-content-center">
-        <div class="col-12 col-md-10 col-lg-8">
-            <p class="lead text-center">
-                <img class="icono" src="assets/img/icons/map-pointer.svg" alt="Ubicación del club">
-                <strong>Club de Ajedrez Capablanca Salamanca</strong>
-            </p>
-            <p class="text-center">
-                Somos un club de ajedrez ubicado en Salamanca, España. Nos dedicamos a promover el ajedrez
-                en toda la provincia, difundiendo la práctica de este noble deporte mental a todos los
-                interesados.
-            </p>
-            <p class="text-center">
-                Fomentamos el aprendizaje, la competencia sana y el desarrollo estratégico en un ambiente
-                acogedor para jugadores de todas las edades y niveles.
-            </p>
-        </div>
+    <div class="row g-4">
+      <div class="col-12 col-md-4" *ngFor="let noticia of noticiasRecientes">
+        <article class="noticia-club" data-revelar>
+          <a class="noticia-club__imagen" [routerLink]="['/actualidad', noticia.slug]"
+             tabindex="-1" aria-hidden="true">
+            <img [src]="noticia.imagenes?.[0]?.url" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="noticia-club__cuerpo">
+            <p class="noticia-club__fecha">{{ noticia.fecha }}</p>
+            <h3 class="noticia-club__titulo">
+              <a [routerLink]="['/actualidad', noticia.slug]">{{ noticia.titulo }}</a>
+            </h3>
+            <p class="noticia-club__extracto">{{ noticia.extracto }}</p>
+            <a class="noticia-club__enlace" [routerLink]="['/actualidad', noticia.slug]">
+              Leer artículo completo <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+      </div>
     </div>
 
-    <div class="row justify-content-center mt-4">
-        <div class="col-12 col-md-10 col-lg-8">
-            <div class="card">
-                <div class="card-body text-center">
-                    <h2 class="card-title">Contacto</h2>
-                    <p class="card-text">
-                        <img class="icono" src="assets/img/icons/map-pointer.svg" alt="Dirección">
-                        Salamanca, Castilla y León, España
-                    </p>
-                    <p class="card-text">
-                        <img class="icono" src="assets/img/icons/home.svg" alt="Actividades">
-                        Consulta nuestra sección de <a routerLink="/actualidad">Actualidad</a> para conocer
-                        los horarios y próximos eventos.
-                    </p>
-                </div>
-            </div>
-        </div>
+    <div class="text-center mt-5">
+      <a class="btn-capablanca" routerLink="/actualidad">Toda la actualidad</a>
     </div>
+  </div>
+</section>
 
-    <div class="row justify-content-center mt-4">
-        <div class="col-12 col-md-10 col-lg-8">
-            <div class="card">
-                <div class="card-body text-center">
-                    <h2 class="card-title">Únete a nuestra comunidad</h2>
-                    <p class="card-text">
-                        Si te apasiona el ajedrez o quieres aprender, ven a conocernos. Tenemos actividades
-                        para todos los niveles, desde principiantes hasta jugadores avanzados.
-                    </p>
-                    <p class="card-text">
-                        <img class="icono" src="assets/img/icons/home.svg" alt="Actividades">
-                        Consulta nuestra sección de <a routerLink="/actualidad">Actualidad</a> para conocer
-                        los próximos eventos y actividades.
-                    </p>
-                </div>
-            </div>
-        </div>
+<!-- ============ ÚNETE ============ -->
+<section class="seccion seccion--azul unete-club">
+  <span class="pieza-lateral pieza-lateral--izquierda" data-pieza data-lado="izquierda" aria-hidden="true">&#9823;</span>
+  <span class="pieza-lateral pieza-lateral--derecha" data-pieza data-lado="derecha" aria-hidden="true">&#9822;</span>
+  <div class="container text-center">
+    <h2 class="titulo-seccion">¿Te gusta el ajedrez?</h2>
+    <div class="ornamento"><span class="ornamento__pieza"></span></div>
+    <p class="unete-club__texto">
+      Si te apasiona el ajedrez o quieres aprender, ven a conocernos. Tenemos actividades
+      para todos los niveles, desde principiantes hasta jugadores avanzados.
+    </p>
+    <div class="unete-club__acciones">
+      <a class="btn-capablanca btn-capablanca--dorado" routerLink="/actualidad">Próximos eventos</a>
+      <a class="btn-capablanca btn-capablanca--claro" routerLink="/homenaje-a-capablanca">Conoce a Capablanca</a>
     </div>
+    <p class="unete-club__lugar">
+      <img class="icono" src="assets/img/icons/map-pointer.svg" alt="" aria-hidden="true">
+      Salamanca, Castilla y León, España
+    </p>
+  </div>
 </section>

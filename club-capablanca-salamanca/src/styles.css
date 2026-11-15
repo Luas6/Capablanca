@@ -60,7 +60,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .seccion {
-  padding: 4.5rem 0;
+  padding: 5.5rem 0;
 }
 
 .seccion--marfil {
@@ -218,7 +218,7 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (max-width: 767.98px) {
   .seccion {
-    padding: 5rem 0;
+    padding: 5.5rem 0;
   }
 
   .titulo-seccion {
