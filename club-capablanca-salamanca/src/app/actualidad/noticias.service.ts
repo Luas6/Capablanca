@@ -8,6 +8,30 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 8,
+      slug: 'torneo-equipos-salamanca-2026-ronda-2-capablanca-macondo',
+      titulo: 'El Capablanca empata 2-2 ante Macondo en la segunda ronda por equipos',
+      extracto: 'Luis Martín y Saúl Matías sumaron los dos puntos del Capablanca en un encuentro muy disputado ante Macondo.',
+      contenido: [
+        'El Club de Ajedrez Capablanca empató 2-2 frente a Macondo en la segunda ronda del torneo por equipos de Salamanca, disputada el 15 de noviembre de 2026. Luis Martín Mateos y Saúl Matías Jiménez ganaron sus partidas; Javier Ángel Sánchez Martín y Marcos Terrero Calles cayeron en las otras dos mesas.',
+        'La primera partida en terminar fue la de la mesa 3. Enrique Sánchez Acosta encontró un peligroso sacrificio de caballo en h7 frente a Saúl, pero no dio con la mejor continuación y se le escapó el punto. Saúl aprovechó la oportunidad para llevarse la victoria.',
+        'En la mesa 4, Marcos jugó con blancas ante Fernando Bullón, que consolidó tácticamente una posición superior y acabó imponiéndose.',
+        'Luis, en la mesa 1, salió mejor de la apertura con una línea que conocía y que, según el análisis de Stockfish, daba ventaja a las negras. Jugó sin errores y, en pocas jugadas, Arturo Bernal perdió una pieza. El punto fue para el Capablanca.',
+        'En la mesa 2, Fernando García obtuvo una posición estratégicamente superior frente a Javier Ángel. Nuestro compañero se defendió con precisión hasta que una combinación táctica de Fernando puso el mate en el tablero y dejó el marcador final en 2-2.',
+        'El resultado y los detalles de las partidas proceden de la crónica del club; al consultar Chess-Results, la segunda ronda aún figuraba sin resultados publicados.'
+      ],
+      fecha: '15 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Chess-Results · Emparejamientos de la ronda 2 (resultados pendientes)',
+      fuenteUrl: 'https://s3.chess-results.com/tnr1525880.aspx?lan=2&art=3&rd=2&SNode=S0',
+      etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
+      imagenes: [
+        { url: 'assets/img/blog-equipos-2026-27-ronda-2/todos-integrantes.jpeg', textoAlternativo: 'Jugadores del Capablanca y Macondo junto a los tableros antes del encuentro', pie: 'El Capablanca y Macondo, antes de comenzar la segunda ronda.' },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-2/mesa-1-2.jpeg', textoAlternativo: 'Dos partidas del encuentro entre Capablanca y Macondo', pie: 'Dos de los tableros de la segunda ronda.', vertical: true },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-2/mesa-3-4.jpeg', textoAlternativo: 'Jugadores ante el tablero durante la ronda por equipos', pie: 'El encuentro frente a Macondo, en juego.', vertical: true }
+      ]
+    },
+    {
       id: 7,
       slug: 'paco-vallejo-campeon-ix-festival-salamanca-2026',
       titulo: 'Paco Vallejo gana el IX Festival Salamanca Cuna del Ajedrez Moderno',
