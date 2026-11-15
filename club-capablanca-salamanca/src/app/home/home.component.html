@@ -17,17 +17,17 @@
   </div>
 </section>
 
-<!-- ============ ACTUALIDAD DESTACADA ============ -->
-<section class="seccion seccion--marfil" *ngIf="noticiasDestacadas.length">
+<!-- ============ ÚLTIMAS NOTICIAS ============ -->
+<section class="seccion seccion--marfil" *ngIf="ultimasNoticias.length">
   <div class="container">
-    <h2 class="titulo-seccion">Actualidad destacada</h2>
+    <h2 class="titulo-seccion">Últimas noticias</h2>
     <div class="ornamento"><span class="ornamento__pieza"></span></div>
     <p class="subtitulo-seccion">
       Las últimas noticias del club y del ajedrez salmantino.
     </p>
 
     <div class="row g-4 justify-content-center">
-      <div class="col-12 col-md-6 col-lg-4" *ngFor="let noticia of noticiasDestacadas">
+      <div class="col-12 col-md-6 col-lg-4" *ngFor="let noticia of ultimasNoticias">
         <article class="tarjeta-destacada">
           <p class="tarjeta-destacada__fecha">{{ noticia.fecha }}</p>
           <h3 class="tarjeta-destacada__titulo">
@@ -129,6 +129,33 @@
           <a class="btn-capablanca" routerLink="/homenaje-a-capablanca">Visitar</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NUESTROS LOGROS ============ -->
+<section class="seccion seccion--marfil" *ngIf="logrosDestacados.length">
+  <div class="container">
+    <h2 class="titulo-seccion">Nuestros logros</h2>
+    <div class="ornamento"><span class="ornamento__pieza"></span></div>
+    <p class="subtitulo-seccion">Los últimos éxitos que queremos compartir contigo.</p>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-12 col-md-6 col-lg-4" *ngFor="let noticia of logrosDestacados">
+        <article class="tarjeta-destacada">
+          <p class="tarjeta-destacada__fecha">{{ noticia.fecha }}</p>
+          <h3 class="tarjeta-destacada__titulo">
+            <a [routerLink]="['/actualidad', noticia.slug]">{{ noticia.titulo }}</a>
+          </h3>
+          <p class="tarjeta-destacada__extracto">{{ noticia.extracto }}</p>
+          <a class="tarjeta-destacada__enlace" [routerLink]="['/actualidad', noticia.slug]">
+            Leer artículo completo
+          </a>
+        </article>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a class="btn-capablanca" routerLink="/actualidad" [queryParams]="{ categoria: 'Destacado' }">Ver todos los logros</a>
     </div>
   </div>
 </section>

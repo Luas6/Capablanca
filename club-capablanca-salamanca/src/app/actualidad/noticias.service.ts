@@ -25,6 +25,7 @@ export class NoticiasService {
       fuente: 'Chess-Results · Emparejamientos de la ronda 2 (resultados pendientes)',
       fuenteUrl: 'https://s3.chess-results.com/tnr1525880.aspx?lan=2&art=3&rd=2&SNode=S0',
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
       imagenes: [
         { url: 'assets/img/blog-equipos-2026-27-ronda-2/todos-integrantes.jpeg', textoAlternativo: 'Jugadores del Capablanca y Macondo junto a los tableros antes del encuentro', pie: 'El Capablanca y Macondo, antes de comenzar la segunda ronda.' },
         { url: 'assets/img/blog-equipos-2026-27-ronda-2/mesa-1-2.jpeg', textoAlternativo: 'Dos partidas del encuentro entre Capablanca y Macondo', pie: 'Dos de los tableros de la segunda ronda.', vertical: true },
@@ -47,7 +48,8 @@ export class NoticiasService {
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'MARCA · Vallejo, ganador del IX Festival Salamanca Cuna del Ajedrez Moderno',
       fuenteUrl: 'https://www.marca.com/ajedrez/2026/11/14/vallejo-brillante-ganador-ix-festival-salamanca-cuna-ajedrez-moderno.html',
-      etiquetas: ['Ajedrez', 'Salamanca', 'Festival', '2026']
+      etiquetas: ['Ajedrez', 'Salamanca', 'Festival', '2026'],
+      categorias: ['Actualidad Salamanca']
     },
     {
       id: 6,
@@ -65,6 +67,7 @@ export class NoticiasService {
       fuente: 'Info64 · Clasificación del IX Festival Internacional de Ajedrez Salamanca (blitz)',
       fuenteUrl: 'https://info64.org/ix-festival-internacional-de-ajedrez-salamanca-cuna-del-ajedrez-moderno-blitz/standings',
       etiquetas: ['Ajedrez', 'Salamanca', 'Blitz', '2026'],
+      categorias: ['Torneos', 'Éxitos', 'Actualidad Salamanca', 'Individual', 'Destacado'],
       imagenes: [
         { url: 'assets/img/blog-ix-festival-internacional-blitz/LuisTrofeoCampeon.jpeg', textoAlternativo: 'Luis Martín Mateos con su premio tras ganar el torneo blitz', pie: 'Luis Martín Mateos, campeón del torneo blitz.', vertical: true },
         { url: 'assets/img/blog-ix-festival-internacional-blitz/Luis.jpeg', textoAlternativo: 'Luis Martín Mateos junto al tablero durante el torneo blitz', pie: 'Luis Martín Mateos, antes de una partida.', vertical: true },
@@ -88,6 +91,7 @@ export class NoticiasService {
       fuente: 'Info64 · XXXII Torneo de Santa Teresa, Memorial Félix García Ares',
       fuenteUrl: 'https://info64.org/xxxii-torneo-de-santa-teresa-memorial-felix-garcia-ares',
       etiquetas: ['Ajedrez', 'Ávila', 'Torneos', '2026'],
+      categorias: ['Crónicas', 'Torneos', 'Individual'],
       imagenes: [
         { url: 'assets/img/blog-XXXII-torneo-santa-teresa/miguel-luis-joseramon.jpeg', textoAlternativo: 'Miguel Gosálvez, Luis Martín Mateos y José Ramón Martín juntos en Ávila', pie: 'Miguel, Luis y José Ramón durante su visita a Ávila.' }
       ]
@@ -110,6 +114,7 @@ export class NoticiasService {
       fuente: 'Chess-Results · Emparejamientos por mesas, ronda 1',
       fuenteUrl: 'https://s3.chess-results.com/tnr1525880.aspx?lan=2&art=3&rd=1&SNode=S0',
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
       imagenes: [
         { url: 'assets/img/blog-equipos-2026-ronda-1/equipo-vertical.jpeg', textoAlternativo: 'Jugadores del Capablanca ante los tableros durante la jornada por equipos', pie: 'El Capablanca en la primera ronda del torneo por equipos.', vertical: true },
         { url: 'assets/img/blog-equipos-2026-ronda-1/Luis-Y-Saul.jpeg', textoAlternativo: 'Luis y Saúl jugando sus partidas en las dos primeras mesas', pie: 'Luis y Saúl sumaron los dos puntos del Capablanca.' }
@@ -131,6 +136,7 @@ export class NoticiasService {
       fuente: 'Club de Ajedrez Capablanca Salamanca',
       fuenteUrl: '/actualidad',
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
       imagenes: [
         { url: 'assets/img/blog-salamanca-rapidas-equipos-17-10-2026/miembros-capablaca-equipo.jpeg', textoAlternativo: 'Integrantes del equipo Capablanca en el Campeonato por Equipos Provincial de Salamanca', pie: 'El equipo del Club Capablanca, presente en el Campeonato por Equipos Provincial 2026/27.' },
         { url: 'assets/img/blog-salamanca-rapidas-equipos-17-10-2026/javeir-capablanca-equipos-2026.jpeg', textoAlternativo: 'Javier Ángel, nuevo integrante del Capablanca, en su debut durante el Campeonato por Equipos Provincial de Salamanca 2026/27', pie: 'Javier Ángel debutó como nuevo integrante del equipo Capablanca.' }
@@ -151,7 +157,8 @@ export class NoticiasService {
       autor: 'Jorge Holguera Illera',
       fuente: 'La Gaceta de Salamanca',
       fuenteUrl: 'https://www.lagacetadesalamanca.es/provincia/samuel-matias-jimenez-corona-campeon-iii-campeonato-20260907175430-ga.html',
-      etiquetas: ['Ajedrez', 'Macotera', 'Peñaranda y Las Villas', 'Salamanca']
+      etiquetas: ['Ajedrez', 'Macotera', 'Peñaranda y Las Villas', 'Salamanca'],
+      categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado']
     },
     {
       id: 2,
@@ -168,7 +175,8 @@ export class NoticiasService {
       autor: 'FECLA',
       fuente: 'FECLA - Federación Castellano-Leonesa de Ajedrez',
       fuenteUrl: 'https://fecla.es/2025/09/11/campeonato-espana-por-tramos-de-elo-2025/',
-      etiquetas: ['Ajedrez', 'Campeonato de España', 'Elo', 'Salamanca']
+      etiquetas: ['Ajedrez', 'Campeonato de España', 'Elo', 'Salamanca'],
+      categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado']
     }
   ];
 

@@ -6,6 +6,46 @@
   margin-bottom: 0.5rem;
 }
 
+.filtros-noticias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+
+.filtros-noticias__boton {
+  border: 1px solid var(--linea);
+  background: #fff;
+  color: var(--azul-capablanca);
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.filtros-noticias__boton:hover,
+.filtros-noticias__boton:focus-visible {
+  border-color: var(--dorado);
+}
+
+.filtros-noticias__boton:focus-visible {
+  outline: 2px solid var(--dorado);
+  outline-offset: 2px;
+}
+
+.filtros-noticias__boton--activo {
+  background: var(--azul-capablanca);
+  border-color: var(--azul-capablanca);
+  color: var(--marfil);
+}
+
+.filtros-noticias__resultado {
+  text-align: center;
+  color: var(--gris-suave);
+  font-size: 0.85rem;
+  margin-bottom: 2rem;
+}
+
 .tarjeta-noticia {
   display: flex;
   flex-direction: column;

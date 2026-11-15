@@ -43,9 +43,10 @@
   margin-bottom: 1.3rem;
   text-align: justify;
   font-size: 1.1rem;
+  color: #313131;
 }
 
-.articulo__entradilla {
+.articulo__cuerpo .articulo__entradilla {
   font-size: 1.25rem;
   color: var(--azul-capablanca);
 }

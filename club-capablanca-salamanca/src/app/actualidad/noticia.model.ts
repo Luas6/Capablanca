@@ -1,3 +1,5 @@
+export type CategoriaNoticia = 'Crónicas' | 'Torneos' | 'Éxitos' | 'Actualidad Salamanca' | 'Individual' | 'Por equipos' | 'Destacado';
+
 export interface Noticia {
   id: number;
   slug: string;
@@ -9,5 +11,6 @@ export interface Noticia {
   fuente: string;
   fuenteUrl: string;
   etiquetas: string[];
+  categorias: CategoriaNoticia[];
   imagenes?: { url: string; textoAlternativo: string; pie: string; vertical?: boolean }[];
 }

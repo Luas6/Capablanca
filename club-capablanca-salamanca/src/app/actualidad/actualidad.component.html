@@ -9,8 +9,19 @@
       </p>
     </header>
 
+    <div class="filtros-noticias" role="group" aria-label="Filtrar noticias por categoría">
+      <button type="button" class="filtros-noticias__boton" [class.filtros-noticias__boton--activo]="categoriaActiva === 'Todas'"
+              [attr.aria-pressed]="categoriaActiva === 'Todas'" (click)="seleccionarCategoria('Todas')">Todas</button>
+      <button type="button" class="filtros-noticias__boton" *ngFor="let categoria of categorias"
+              [class.filtros-noticias__boton--activo]="categoriaActiva === categoria"
+              [attr.aria-pressed]="categoriaActiva === categoria" (click)="seleccionarCategoria(categoria)">{{ categoria }}</button>
+    </div>
+    <p class="filtros-noticias__resultado" aria-live="polite">
+      {{ noticiasFiltradas.length }} {{ noticiasFiltradas.length === 1 ? 'noticia' : 'noticias' }}
+    </p>
+
     <div class="row g-4">
-      <div class="col-12 col-md-6 col-lg-4" *ngFor="let noticia of noticias">
+      <div class="col-12 col-md-6 col-lg-4" *ngFor="let noticia of noticiasFiltradas">
         <article class="tarjeta-noticia">
           <div class="tarjeta-noticia__cuerpo">
             <p class="tarjeta-noticia__fecha">{{ noticia.fecha }}</p>

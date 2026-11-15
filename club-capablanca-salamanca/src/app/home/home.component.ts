@@ -8,9 +8,12 @@ import { Noticia } from '../actualidad/noticia.model';
   styleUrls: ['./home.component.css']
 })
 export class HomeComponent {
-  noticiasDestacadas: Noticia[];
+  ultimasNoticias: Noticia[];
+  logrosDestacados: Noticia[];
 
   constructor(noticiasService: NoticiasService) {
-    this.noticiasDestacadas = noticiasService.obtenerNoticias().slice(0, 3);
+    const noticias = noticiasService.obtenerNoticias();
+    this.ultimasNoticias = noticias.slice(0, 3);
+    this.logrosDestacados = noticias.filter(noticia => noticia.categorias.includes('Destacado')).slice(0, 3);
   }
 }
