@@ -116,7 +116,17 @@
   color: var(--azul-capablanca);
 }
 
+@media (max-width: 991.98px) {
+  .articulo-seccion {
+    padding-top: 8rem;
+  }
+}
+
 @media (max-width: 767.98px) {
+  .articulo__cuerpo p {
+    text-align: left;
+  }
+
   .articulo {
     padding: 2rem 1.4rem 1.6rem;
   }
