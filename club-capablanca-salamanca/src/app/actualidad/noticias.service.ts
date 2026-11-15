@@ -8,6 +8,24 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 7,
+      slug: 'paco-vallejo-campeon-ix-festival-salamanca-2026',
+      titulo: 'Paco Vallejo gana el IX Festival Salamanca Cuna del Ajedrez Moderno',
+      extracto: 'El gran maestro se impuso en el Magistral con 8,5 puntos de 10 en una edición que unió ajedrez, arte y el legado de Lucena.',
+      contenido: [
+        'Paco Vallejo se proclamó campeón del torneo magistral del IX Festival Salamanca Cuna del Ajedrez Moderno el 14 de noviembre de 2026. Cerró la competición con 8,5 puntos en 10 rondas tras ganar sus dos últimas partidas en el Centro Internacional del Español.',
+        'José Eduardo Martínez Alcántara terminó segundo, con 7 puntos, y Loek van Wely fue tercero, con 6,5. La joven Bodhana Sivanandan acabó cuarta y fue la mejor clasificada entre las participantes femeninas.',
+        'El festival también permitió acercarse a la historia del ajedrez en Salamanca: hubo una visita a la Biblioteca General Histórica de la Universidad de Salamanca para conocer el incunable de Lucena que allí se conserva, una obra vinculada a los orígenes del ajedrez moderno.',
+        'La jornada de clausura incluyó actividades culturales en el Centro Internacional del Español. Joaquín Espejo ofreció la conferencia «Mis vivencias con Veselin Topalov» y Nistal Mayorga presentó «64 miradas», sus libros «Miradas de Campeones» y «Miradas de Campeonas» y una pintura de Lucena.',
+        'Una edición que dejó una victoria destacada de Vallejo y recordó, entre partidas y conferencias, el vínculo de Salamanca con la historia del ajedrez.'
+      ],
+      fecha: '14 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'MARCA · Vallejo, ganador del IX Festival Salamanca Cuna del Ajedrez Moderno',
+      fuenteUrl: 'https://www.marca.com/ajedrez/2026/11/14/vallejo-brillante-ganador-ix-festival-salamanca-cuna-ajedrez-moderno.html',
+      etiquetas: ['Ajedrez', 'Salamanca', 'Festival', '2026']
+    },
+    {
       id: 6,
       slug: 'luis-martin-campeon-ix-festival-salamanca-blitz-2026',
       titulo: 'Luis Martín Mateos gana el blitz del IX Festival Internacional de Ajedrez de Salamanca',
