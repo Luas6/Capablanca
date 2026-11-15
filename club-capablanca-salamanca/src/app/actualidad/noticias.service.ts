@@ -18,12 +18,13 @@ export class NoticiasService {
         'En la mesa 4, Marcos jugó con blancas ante Fernando Bullón, que consolidó tácticamente una posición superior y acabó imponiéndose.',
         'Luis, en la mesa 1, salió mejor de la apertura con una línea que conocía y que, según el análisis de Stockfish, daba ventaja a las negras. Jugó sin errores y, en pocas jugadas, Arturo Bernal perdió una pieza. El punto fue para el Capablanca.',
         'En la mesa 2, Fernando García obtuvo una posición estratégicamente superior frente a Javier Ángel. Nuestro compañero se defendió con precisión hasta que una combinación táctica de Fernando puso el mate en el tablero y dejó el marcador final en 2-2.',
-        'El resultado y los detalles de las partidas proceden de la crónica del club; al consultar Chess-Results, la segunda ronda aún figuraba sin resultados publicados.'
+        'En los otros encuentros de la ronda, Casino ganó 2½-1½ a Alba de Tormes, Helmantica empató 2-2 con Alcaraván, USAL se impuso 3½-½ al Ateneo y Béjar venció 2½-1½ a Salamanca.',
+        'El resultado y los detalles de las partidas proceden de la crónica del club y de los emparejamientos publicados en Chess-Results.'
       ],
       fecha: '15 de noviembre de 2026',
       autor: 'Club de Ajedrez Capablanca Salamanca',
-      fuente: 'Chess-Results · Emparejamientos de la ronda 2 (resultados pendientes)',
-      fuenteUrl: 'https://s3.chess-results.com/tnr1525880.aspx?lan=2&art=3&rd=2&SNode=S0',
+      fuente: 'Chess-Results · Emparejamientos por mesas de la ronda 2',
+      fuenteUrl: 'https://s1.chess-results.com/tnr1525880.aspx?lan=2&art=3&rd=2&SNode=S0',
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
       categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
       imagenes: [
