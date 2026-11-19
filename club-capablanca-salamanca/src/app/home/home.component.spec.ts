@@ -29,4 +29,21 @@ describe('HomeComponent', () => {
     expect(component.logrosDestacados.every(noticia => noticia.categorias.includes('Destacado'))).toBeTrue();
     expect(component.logrosDestacados.some(noticia => noticia.slug === 'paco-vallejo-campeon-ix-festival-salamanca-2026')).toBeFalse();
   });
+
+  it('muestra fotos y un fondo de reserva en las últimas noticias', () => {
+    const tarjetas: HTMLElement[] = Array.from(
+      fixture.nativeElement.querySelectorAll('.row .tarjeta-destacada--con-imagen')
+    );
+    expect(tarjetas.length).toBe(3);
+    tarjetas.forEach((tarjeta, indice) => {
+      const noticia = component.ultimasNoticias[indice];
+      const imagen = tarjeta.querySelector('img');
+      if (noticia.imagenes?.length) {
+        expect(imagen?.getAttribute('src')).toBe(noticia.imagenes[0].url);
+      } else {
+        expect(imagen).toBeNull();
+        expect(tarjeta.querySelector('.tarjeta-destacada__imagen--vacia')).not.toBeNull();
+      }
+    });
+  });
 });

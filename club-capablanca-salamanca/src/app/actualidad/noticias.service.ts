@@ -186,7 +186,11 @@ export class NoticiasService {
       fuente: 'La Gaceta de Salamanca',
       fuenteUrl: 'https://www.lagacetadesalamanca.es/provincia/samuel-matias-jimenez-corona-campeon-iii-campeonato-20260907175430-ga.html',
       etiquetas: ['Ajedrez', 'Macotera', 'Peñaranda y Las Villas', 'Salamanca'],
-      categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado']
+      categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado'],
+      imagenes: [
+        { url: 'assets/img/blog-macotera-iii-virgen-encina/saul-premio-amador.jpeg', textoAlternativo: 'Saúl Matías junto al IM Amador durante la entrega de premios del torneo', pie: 'Saúl Matías, con el IM Amador, en la entrega de premios.' },
+        { url: 'assets/img/blog-macotera-iii-virgen-encina/participantes.jpeg', textoAlternativo: 'Participantes disputando sus partidas en la Plaza Mayor de Macotera', pie: 'El torneo se disputó al aire libre en la Plaza Mayor de Macotera.' }
+      ]
     },
     {
       id: 2,
@@ -204,7 +208,10 @@ export class NoticiasService {
       fuente: 'FECLA - Federación Castellano-Leonesa de Ajedrez',
       fuenteUrl: 'https://fecla.es/2025/09/11/campeonato-espana-por-tramos-de-elo-2025/',
       etiquetas: ['Ajedrez', 'Campeonato de España', 'Elo', 'Salamanca'],
-      categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado']
+      categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado'],
+      imagenes: [
+        { url: 'assets/img/blog-luis-bronce-tramos-espana/luis.jpeg', textoAlternativo: 'Luis Martín Mateos anotando en la planilla durante el Campeonato de España por Tramos de Elo', pie: 'Luis Martín Mateos anota en la planilla durante una de las partidas del campeonato.', vertical: true }
+      ]
     }
   ];
 

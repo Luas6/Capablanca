@@ -28,15 +28,25 @@
 
     <div class="row g-4 justify-content-center">
       <div class="col-12 col-md-6 col-lg-4" *ngFor="let noticia of ultimasNoticias">
-        <article class="tarjeta-destacada">
-          <p class="tarjeta-destacada__fecha">{{ noticia.fecha }}</p>
-          <h3 class="tarjeta-destacada__titulo">
-            <a [routerLink]="['/actualidad', noticia.slug]">{{ noticia.titulo }}</a>
-          </h3>
-          <p class="tarjeta-destacada__extracto">{{ noticia.extracto }}</p>
-          <a class="tarjeta-destacada__enlace" [routerLink]="['/actualidad', noticia.slug]">
-            Leer artículo completo
+        <article class="tarjeta-destacada tarjeta-destacada--con-imagen">
+          <a class="tarjeta-destacada__imagen" [routerLink]="['/actualidad', noticia.slug]"
+             tabindex="-1" aria-hidden="true" *ngIf="noticia.imagenes?.length">
+            <img [src]="noticia.imagenes?.[0]?.url" alt="" loading="lazy" decoding="async">
           </a>
+          <div class="tarjeta-destacada__imagen tarjeta-destacada__imagen--vacia" aria-hidden="true"
+               *ngIf="!noticia.imagenes?.length">
+            <span>&#9822;</span>
+          </div>
+          <div class="tarjeta-destacada__cuerpo">
+            <p class="tarjeta-destacada__fecha">{{ noticia.fecha }}</p>
+            <h3 class="tarjeta-destacada__titulo">
+              <a [routerLink]="['/actualidad', noticia.slug]">{{ noticia.titulo }}</a>
+            </h3>
+            <p class="tarjeta-destacada__extracto">{{ noticia.extracto }}</p>
+            <a class="tarjeta-destacada__enlace" [routerLink]="['/actualidad', noticia.slug]">
+              Leer artículo completo
+            </a>
+          </div>
         </article>
       </div>
     </div>
@@ -152,15 +162,26 @@
            aria-roledescription="carrusel"
            aria-label="Logros destacados"
            tabindex="0">
-        <article class="tarjeta-destacada logros-carrusel__item" *ngFor="let noticia of logrosDestacados">
-          <p class="tarjeta-destacada__fecha">{{ noticia.fecha }}</p>
-          <h3 class="tarjeta-destacada__titulo">
-            <a [routerLink]="['/actualidad', noticia.slug]">{{ noticia.titulo }}</a>
-          </h3>
-          <p class="tarjeta-destacada__extracto">{{ noticia.extracto }}</p>
-          <a class="tarjeta-destacada__enlace" [routerLink]="['/actualidad', noticia.slug]">
-            Leer artículo completo
+        <article class="tarjeta-destacada tarjeta-destacada--con-imagen logros-carrusel__item"
+                 *ngFor="let noticia of logrosDestacados">
+          <a class="tarjeta-destacada__imagen" [routerLink]="['/actualidad', noticia.slug]"
+             tabindex="-1" aria-hidden="true" *ngIf="noticia.imagenes?.length">
+            <img [src]="noticia.imagenes?.[0]?.url" alt="" loading="lazy" decoding="async">
           </a>
+          <div class="tarjeta-destacada__imagen tarjeta-destacada__imagen--vacia" aria-hidden="true"
+               *ngIf="!noticia.imagenes?.length">
+            <span>&#9822;</span>
+          </div>
+          <div class="tarjeta-destacada__cuerpo">
+            <p class="tarjeta-destacada__fecha">{{ noticia.fecha }}</p>
+            <h3 class="tarjeta-destacada__titulo">
+              <a [routerLink]="['/actualidad', noticia.slug]">{{ noticia.titulo }}</a>
+            </h3>
+            <p class="tarjeta-destacada__extracto">{{ noticia.extracto }}</p>
+            <a class="tarjeta-destacada__enlace" [routerLink]="['/actualidad', noticia.slug]">
+              Leer artículo completo
+            </a>
+          </div>
         </article>
       </div>
 
