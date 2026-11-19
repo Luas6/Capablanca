@@ -163,7 +163,86 @@
   color: var(--dorado);
 }
 
+/* ============ CARRUSEL DE LOGROS ============ */
+
+.logros-carrusel {
+  margin-top: 0.5rem;
+}
+
+.logros-carrusel__controles {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.logros-carrusel__pista {
+  display: flex;
+  align-items: stretch;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 0.25rem 0.25rem 1rem;
+  scrollbar-width: none;
+}
+
+.logros-carrusel__pista::-webkit-scrollbar {
+  display: none;
+}
+
+.logros-carrusel__pista:focus-visible {
+  outline: 2px solid var(--dorado);
+  outline-offset: 4px;
+}
+
+.logros-carrusel__item {
+  flex: 0 0 calc((100% - 3rem) / 3);
+  height: auto;
+  scroll-snap-align: start;
+}
+
+.logros-carrusel__flecha {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0;
+  background-color: transparent;
+  border: 1px solid var(--linea);
+  color: var(--azul-capablanca);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.logros-carrusel__flecha:hover,
+.logros-carrusel__flecha:focus-visible {
+  background-color: var(--azul-capablanca);
+  border-color: var(--azul-capablanca);
+  color: var(--marfil);
+}
+
+.logros-carrusel__flecha:focus-visible {
+  outline: 2px solid var(--dorado);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logros-carrusel__pista {
+    scroll-behavior: auto;
+  }
+}
+
 /* ============ RESPONSIVE ============ */
+
+@media (max-width: 1199.98px) {
+  .logros-carrusel__item {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+}
 
 @media (max-width: 767.98px) {
   .hero {
@@ -180,5 +259,18 @@
 
   .tarjeta-destacada {
     padding: 1.8rem 1.4rem;
+  }
+
+  .logros-carrusel__pista {
+    gap: 1rem;
+    padding: 0.25rem 0.25rem 0.75rem;
+  }
+
+  .logros-carrusel__item {
+    flex-basis: 88%;
+  }
+
+  .logros-carrusel__controles {
+    display: none;
   }
 }

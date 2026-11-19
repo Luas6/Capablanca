@@ -23,9 +23,9 @@ describe('HomeComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('muestra tres noticias recientes y los tres últimos logros destacados', () => {
+  it('muestra tres noticias recientes y todos los logros destacados', () => {
     expect(component.ultimasNoticias.length).toBe(3);
-    expect(component.logrosDestacados.length).toBe(3);
+    expect(component.logrosDestacados.length).toBeGreaterThanOrEqual(3);
     expect(component.logrosDestacados.every(noticia => noticia.categorias.includes('Destacado'))).toBeTrue();
     expect(component.logrosDestacados.some(noticia => noticia.slug === 'paco-vallejo-campeon-ix-festival-salamanca-2026')).toBeFalse();
   });

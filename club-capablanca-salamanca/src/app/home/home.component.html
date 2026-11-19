@@ -140,9 +140,19 @@
     <div class="ornamento"><span class="ornamento__pieza"></span></div>
     <p class="subtitulo-seccion">Los últimos éxitos que queremos compartir contigo.</p>
 
-    <div class="row g-4 justify-content-center">
-      <div class="col-12 col-md-6 col-lg-4" *ngFor="let noticia of logrosDestacados">
-        <article class="tarjeta-destacada">
+    <div class="logros-carrusel"
+         (mouseenter)="pausarLogros()"
+         (mouseleave)="reanudarLogros()"
+         (focusin)="pausarLogros()"
+         (focusout)="reanudarLogros()"
+         (touchstart)="detenerLogrosPorInteraccion()">
+      <div #pistaLogros
+           class="logros-carrusel__pista"
+           role="region"
+           aria-roledescription="carrusel"
+           aria-label="Logros destacados"
+           tabindex="0">
+        <article class="tarjeta-destacada logros-carrusel__item" *ngFor="let noticia of logrosDestacados">
           <p class="tarjeta-destacada__fecha">{{ noticia.fecha }}</p>
           <h3 class="tarjeta-destacada__titulo">
             <a [routerLink]="['/actualidad', noticia.slug]">{{ noticia.titulo }}</a>
@@ -152,6 +162,17 @@
             Leer artículo completo
           </a>
         </article>
+      </div>
+
+      <div class="logros-carrusel__controles">
+        <button type="button" class="logros-carrusel__flecha"
+                aria-label="Ver logros anteriores" (click)="desplazarLogros(-1)">
+          &#10094;
+        </button>
+        <button type="button" class="logros-carrusel__flecha"
+                aria-label="Ver más logros" (click)="desplazarLogros(1)">
+          &#10095;
+        </button>
       </div>
     </div>
     <div class="text-center mt-5">

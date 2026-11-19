@@ -8,6 +8,33 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 9,
+      slug: 'saul-matias-jimenez-gana-i-torneo-bar-la-isla',
+      titulo: 'Saúl Matías Jiménez gana el I Torneo de Ajedrez Bar La Isla',
+      extracto: 'El jugador del Capablanca ganó cinco de sus seis partidas y se llevó el primer puesto por desempate; Fernando Castaño y Alberto Hortiguela completaron el podio.',
+      contenido: [
+        'Saúl Matías Jiménez, del Club de Ajedrez Capablanca Salamanca, se proclamó vencedor del I Torneo de Ajedrez Bar La Isla, celebrado el 18 de noviembre de 2026 en Salamanca. El jugador ganó cinco de sus seis partidas y se llevó el primer puesto por desempate. Fernando Castaño y Alberto Hortiguela completaron el podio.',
+        'El torneo, organizado por el Club Ajedrez Macondo en el Bar La Isla, se disputó a seis rondas con un ritmo de cinco minutos más tres segundos por jugada. La cita repartió premios entre los tres primeros clasificados.',
+        'Del Capablanca también participaron Fernando Flores, Javier Sánchez y José Ramón Martín.',
+        'El club quiere agradecer al Bar La Isla la organización del torneo y a los miembros del Club Ajedrez Macondo su labor en la gestión de la competición.',
+        'Los datos de la clasificación y las fotografías proceden de la organización del torneo.'
+      ],
+      fecha: '18 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Club de Ajedrez Capablanca Salamanca',
+      fuenteUrl: '/actualidad',
+      etiquetas: ['Ajedrez', 'Salamanca', 'Bar La Isla', 'Macondo', '2026'],
+      categorias: ['Crónicas', 'Torneos', 'Éxitos', 'Actualidad Salamanca', 'Individual', 'Destacado'],
+      imagenes: [
+        { url: 'assets/img/blog-I-torneo-bar-isla/todos-jugadores.jpeg', textoAlternativo: 'Vista general de la sala del Bar La Isla durante una de las rondas del torneo', pie: 'Una de las rondas del I Torneo de Ajedrez Bar La Isla, en Salamanca.' },
+        { url: 'assets/img/blog-I-torneo-bar-isla/jugadores-fila-1.jpeg', textoAlternativo: 'Varios jugadores concentrados en sus partidas durante el torneo', pie: 'Los relojes marcaban partidas a cinco minutos más tres segundos.', vertical: true },
+        { url: 'assets/img/blog-I-torneo-bar-isla/saul-matias-premio.jpeg', textoAlternativo: 'Saúl Matías con los premios del I Torneo de Ajedrez Bar La Isla', pie: 'El campeón, con el trofeo y los obsequios del torneo.' },
+        { url: 'assets/img/blog-I-torneo-bar-isla/fernando-castano.jpeg', textoAlternativo: 'Fernando Castaño con los premios del torneo', pie: 'Fernando Castaño, integrante del podio del torneo.', vertical: true },
+        { url: 'assets/img/blog-I-torneo-bar-isla/alberto-hortiguela.jpeg', textoAlternativo: 'Alberto Hortiguela con uno de los premios del torneo', pie: 'Alberto Hortiguela, integrante del podio del torneo.', vertical: true },
+        { url: 'assets/img/blog-I-torneo-bar-isla/Cartel-isla-bar.jpeg', textoAlternativo: 'Cartel del I Torneo de Ajedrez Bar La Isla', pie: 'Cartel del torneo, organizado por el Club Ajedrez Macondo.', vertical: true }
+      ]
+    },
+    {
       id: 8,
       slug: 'torneo-equipos-salamanca-2026-ronda-2-capablanca-macondo',
       titulo: 'El Capablanca empata 2-2 ante Macondo en la segunda ronda por equipos',
