@@ -8,6 +8,28 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 11,
+      slug: 'capablanca-i-torneo-ajedrez-zamora-la-bien-cercada',
+      titulo: 'El Capablanca, presente en el I Torneo de Ajedrez sub-2400 «Zamora, la Bien Cercada»',
+      extracto: 'Luis Martín Mateos y Saúl Matías Jiménez representaron al Capablanca en Zamora. Más allá de la clasificación, se quedan con buenas partidas y un fin de semana que disfrutaron de principio a fin.',
+      contenido: [
+        'Luis Martín Mateos y Saúl Matías Jiménez llevaron el nombre del Capablanca a Zamora, donde del 20 al 22 de noviembre se disputó la primera edición del Torneo de Ajedrez sub-2400 «Zamora, la Bien Cercada». El Hotel Rey Don Sancho acogió siete rondas de ajedrez, con una hora por jugador y un incremento de treinta segundos por jugada.',
+        'De las siete partidas, tanto Luis como Saúl perdieron una por un error grave. En el resto jugaron a buen nivel y pelearon cada partida, incluso frente a rivales con un Elo superior. Más allá de esos errores, los dos se llevan buenas partidas y el recuerdo de un fin de semana que disfrutaron en Zamora.',
+        'A Zamora viajamos con nuestro amigo Sergio Sánchez y compartimos el fin de semana con otros ajedrecistas salmantinos. La alegría de la expedición la puso Lucía Sánchez Elena, que se proclamó campeona femenina del torneo. ¡Enhorabuena, Lucía!'
+      ],
+      fecha: '22 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Info64 · Ficha del torneo',
+      fuenteUrl: 'https://info64.org/i-torneo-de-ajedrez-sub-2400-zamora-la-bien-cercada',
+      etiquetas: ['Ajedrez', 'Zamora', 'Sub-2400', '2026'],
+      categorias: ['Crónicas', 'Torneos', 'Individual'],
+      imagenes: [
+        { url: 'assets/img/blog-zamora-la-bien-cercada-i/Luis-durante-partidas.jpeg', textoAlternativo: 'Luis Martín Mateos ante el tablero durante el torneo de Zamora', pie: 'Luis Martín Mateos, durante una de sus partidas en Zamora.' },
+        { url: 'assets/img/blog-zamora-la-bien-cercada-i/Saul-durante-partida-vs-cm.jpeg', textoAlternativo: 'Saúl Matías Jiménez disputando una partida en el torneo de Zamora', pie: 'Saúl Matías Jiménez, en plena partida en «Zamora, la Bien Cercada».' },
+        { url: 'assets/img/blog-zamora-la-bien-cercada-i/foto-torneo-standing.jpeg', textoAlternativo: 'Trofeos del torneo sobre una mesa junto al cartel del Club Deportivo Zamora Z Ajedrez', pie: 'Los trofeos de «Zamora, la Bien Cercada» junto al cartel promocional del club anfitrión.' }
+      ]
+    },
+    {
       id: 10,
       slug: 'torneo-equipos-salamanca-2026-ronda-3-capablanca-casino',
       titulo: 'El Capablanca vence 3-1 al Casino y suma su primera victoria de la temporada',
