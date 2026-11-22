@@ -8,6 +8,27 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 10,
+      slug: 'torneo-equipos-salamanca-2026-ronda-3-capablanca-casino',
+      titulo: 'El Capablanca vence 3-1 al Casino y suma su primera victoria de la temporada',
+      extracto: 'Patxi Rivas y Javier Sánchez Martín adelantaron al Capablanca, y Marcos Terrero cerró el 3-1 ante el Casino tras dos empates en las primeras rondas.',
+      contenido: [
+        'El Capablanca se impuso por 3-1 al Casino en la tercera ronda del torneo por equipos de Salamanca. Después de empatar en las dos primeras jornadas, el equipo celebró su primera victoria de la temporada.',
+        'Juan Francisco «Patxi» Rivas Martín y Javier Ángel Sánchez Martín fueron los primeros en terminar y ganaron sus partidas para poner el 2-0. El Casino recortó distancias gracias a la buena actuación del rival de José Ramón Martín, que se llevó el punto y dejó el marcador en 2-1.',
+        'Solo quedaba en juego la partida de Marcos Terrero Calles. Marcos acabó ganando y puso el 3-1 definitivo. Después de dos empates, esta primera victoria nos sabe especialmente bien.'
+      ],
+      fecha: '22 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Crónica del Club de Ajedrez Capablanca Salamanca',
+      fuenteUrl: 'actualidad',
+      etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
+      imagenes: [
+        { url: 'assets/img/blog-equipos-2026-27-ronda-3/integrantes-1.jpeg', textoAlternativo: 'Jugadores frente a sus tableros durante la tercera ronda por equipos', pie: 'El encuentro entre el Capablanca y el Casino, en juego.' },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-3/integrantes-2.jpeg', textoAlternativo: 'Vista de la sala de juego con varias partidas en marcha', pie: 'Otra vista de los tableros durante la tercera ronda.' }
+      ]
+    },
+    {
       id: 9,
       slug: 'saul-matias-jimenez-gana-i-torneo-bar-la-isla',
       titulo: 'Saúl Matías Jiménez gana el I Torneo de Ajedrez Bar La Isla',
