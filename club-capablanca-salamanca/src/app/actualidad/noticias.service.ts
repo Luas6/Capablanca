@@ -8,6 +8,27 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 12,
+      slug: 'luis-martin-mateos-premio-sub-16-blitz-tinosillos-2026',
+      titulo: 'Luis Martín Mateos logra el premio sub-16 en el maratón de blitz de Tiñosillos',
+      extracto: 'El Capablanca estuvo representado en Tiñosillos (Ávila) por Luis Martín Mateos, que obtuvo un premio sub-16 tras sumar 13,5 puntos en 24 rondas.',
+      contenido: [
+        'El Club de Ajedrez Capablanca Salamanca estuvo presente en Tiñosillos (Ávila) el 28 de noviembre. Allí, Luis Martín Mateos representó al club en el torneo AEVUM Chess Ávila «Estancia Fuego», un maratón de blitz de 24 rondas con tres minutos por jugador y dos segundos de incremento por jugada.',
+        'Luis sumó 13,5 puntos y terminó en el puesto 22 de la clasificación general. Según Chess-Results, su rendimiento fue de 1980 y ganó 124 puntos de Elo FIDE de blitz. Su actuación le valió un premio en la categoría sub-16.',
+        'Nos alegra ver al Capablanca representado en los torneos de Ávila y que Luis haya vuelto de Tiñosillos con este reconocimiento. ¡Enhorabuena, Luis!'
+      ],
+      fecha: '28 de noviembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Chess-Results · Ficha del torneo',
+      fuenteUrl: 'https://s1.chess-results.com/tnr1539144.aspx?lan=2&flag=30&turdet=YES&SNode=S0',
+      etiquetas: ['Ajedrez', 'Tiñosillos', 'Ávila', 'Blitz', 'Sub-16'],
+      categorias: ['Crónicas', 'Torneos', 'Éxitos', 'Individual', 'Destacado'],
+      imagenes: [
+        { url: 'assets/img/blog-tinosillos/luis-sub-16.jpeg', textoAlternativo: 'Luis Martín Mateos con el trofeo durante la entrega de premios en Tiñosillos', pie: 'Luis Martín Mateos, con su premio sub-16 en Tiñosillos.', vertical: true },
+        { url: 'assets/img/blog-tinosillos/cartel.jpeg', textoAlternativo: 'Cartel del maratón de blitz AEVUM Chess Ávila «Estancia Fuego», celebrado en Tiñosillos el 28 de noviembre de 2026', pie: 'Cartel del maratón de blitz «Estancia Fuego».', vertical: true }
+      ]
+    },
+    {
       id: 11,
       slug: 'capablanca-i-torneo-ajedrez-zamora-la-bien-cercada',
       titulo: 'El Capablanca, presente en el I Torneo de Ajedrez sub-2400 «Zamora, la Bien Cercada»',
