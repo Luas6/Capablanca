@@ -13,8 +13,8 @@ export class NoticiasService {
       titulo: 'El Capablanca vence 2½–1½ al Helmántica y se coloca segundo',
       extracto: 'Miguel Gosálvez decidió el encuentro en el tercer tablero. El Capablanca sigue invicto tras cuatro rondas, con dos victorias y dos empates.',
       contenido: [
-        'El Capablanca se impuso por 2½–1½ al Helmántica en la cuarta ronda del campeonato por equipos de Salamanca, disputada el 29 de noviembre. El encuentro empezó con un 1–0 a nuestro favor: Juan Francisco «Patxi» Rivas Martín sumó el punto del cuarto tablero por incomparecencia.',
-        'En el primer tablero, Saúl Matías Jiménez jugó con negras ante José Manuel Hernández Martín. Tras una lucha igualada y una partida de gran precisión, ambos firmaron tablas y el Capablanca se puso 1½–½ por delante.',
+        'El Capablanca se impuso por 2½–1½ al Helmántica en la cuarta ronda del campeonato por equipos de Salamanca, disputada el 29 de noviembre.',
+        'El encuentro empezó con un 1–0 a nuestro favor: Juan Francisco «Patxi» Rivas Martín sumó el punto del cuarto tablero por incomparecencia. En el primer tablero, Saúl Matías Jiménez jugó con negras ante José Manuel Hernández Martín. Tras una lucha igualada y una partida de gran precisión, ambos firmaron tablas y el Capablanca se puso 1½–½ por delante.',
         'Quedaban en juego las partidas de Marcos Terrero Calles y Miguel Gosálvez Mariño («MGMOSO»). Marcos cayó ante Celia Sánchez García tras un sacrificio contra el enroque, lo que igualó el encuentro. En el tercer tablero, Miguel aprovechó una oportunidad táctica en el medio juego frente a María de Fátima García López y se llevó el punto que selló el 2½–1½.',
         'Con esta segunda victoria consecutiva, el Capablanca sigue invicto tras cuatro rondas y ocupa el segundo puesto de la clasificación, por detrás de la USAL.',
         'En los demás encuentros, Galledrez ganó 3–1 al Casino, la USAL venció 4–0 a Alba de Tormes y Salamanca se impuso 3–1 al Ateneo. Béjar ganó 3–1 al Alcaraván, según la información del club.'
