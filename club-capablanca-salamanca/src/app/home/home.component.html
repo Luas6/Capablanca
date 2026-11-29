@@ -13,6 +13,7 @@
     <div class="hero__acciones">
       <a class="btn-capablanca btn-capablanca--claro" routerLink="/club">Conoce el club</a>
       <a class="btn-capablanca btn-capablanca--dorado" routerLink="/actualidad">Últimas noticias</a>
+      <a class="btn-capablanca btn-capablanca--claro" href="#contacto">Contacto</a>
     </div>
   </div>
 </section>
@@ -199,5 +200,39 @@
     <div class="text-center mt-5">
       <a class="btn-capablanca" routerLink="/actualidad" [queryParams]="{ categoria: 'Destacado' }">Ver todos los logros</a>
     </div>
+  </div>
+</section>
+
+<section id="contacto" class="seccion contacto" aria-labelledby="titulo-contacto">
+  <div class="container">
+    <h2 id="titulo-contacto" class="titulo-seccion">Contacta con el club</h2>
+    <div class="ornamento"><span class="ornamento__pieza"></span></div>
+    <p class="subtitulo-seccion">¿Quieres venir a jugar o saber más sobre el club? Escríbenos.</p>
+
+    <form class="contacto__formulario" action="https://formsubmit.co/saulmaji@gmail.com" method="post"
+          aria-describedby="contacto-privacidad">
+      <input type="hidden" name="_subject" value="Nuevo mensaje para el Club Capablanca Salamanca">
+      <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <label for="contacto-nombre" class="form-label">Nombre</label>
+          <input id="contacto-nombre" class="form-control" name="nombre" autocomplete="name" required maxlength="100">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="contacto-respuesta" class="form-label">Correo electrónico o teléfono</label>
+          <input id="contacto-respuesta" class="form-control" type="text" name="contacto" required maxlength="254"
+                 pattern="[^@\s]+@[^@\s]+\.[^@\s]+|\+?[0-9](?:[ .\-]?[0-9]){6,14}"
+                 title="Introduce un correo electrónico válido o un teléfono de 7 a 15 dígitos.">
+        </div>
+        <div class="col-12">
+          <label for="contacto-mensaje" class="form-label">Mensaje</label>
+          <textarea id="contacto-mensaje" class="form-control" name="mensaje" rows="5" required maxlength="3000"></textarea>
+        </div>
+      </div>
+      <p id="contacto-privacidad" class="contacto__aviso">
+        Todos los campos son obligatorios. Usaremos tus datos para responder a tu consulta.
+        El envío se tramita mediante <a href="https://formsubmit.co/privacy.pdf">FormSubmit (política de privacidad)</a>.
+      </p>
+      <button class="btn-capablanca" type="submit">Enviar mensaje</button>
+    </form>
   </div>
 </section>

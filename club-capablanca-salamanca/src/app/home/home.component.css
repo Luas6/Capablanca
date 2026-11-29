@@ -287,6 +287,38 @@
   }
 }
 
+/* ============ CONTACTO ============ */
+
+.contacto {
+  scroll-margin-top: 5rem;
+}
+
+.contacto__formulario {
+  max-width: 42rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background-color: #fff;
+  border: 1px solid var(--linea);
+  border-top: 3px solid var(--dorado);
+  color: var(--azul-capablanca);
+}
+
+.contacto__formulario .form-control {
+  border-color: var(--gris-suave);
+  border-radius: 0;
+}
+
+.contacto__formulario .form-control:focus {
+  border-color: var(--azul-capablanca);
+  box-shadow: 0 0 0 2px var(--azul-capablanca);
+}
+
+.contacto__aviso {
+  margin: 1rem 0 1.5rem;
+  font-size: 0.9rem;
+  color: var(--gris-suave);
+}
+
 /* ============ RESPONSIVE ============ */
 
 @media (max-width: 1199.98px) {
