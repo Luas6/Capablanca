@@ -7,12 +7,15 @@
         <span class="barra-navegacion__sub">Club de Ajedrez · Salamanca</span>
       </span>
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+    <button #botonMenu class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
             aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú de navegación">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
+        <li class="nav-item" *ngIf="!esInicio">
+          <a class="nav-link" routerLink="/" (click)="cerrarMenu(botonMenu)">Inicio</a>
+        </li>
         <li class="nav-item">
           <a class="nav-link" routerLink="/club" routerLinkActive="activo">Club</a>
         </li>
@@ -21,6 +24,10 @@
         </li>
         <li class="nav-item">
           <a class="nav-link" routerLink="/homenaje-a-capablanca" routerLinkActive="activo">Homenaje a Capablanca</a>
+        </li>
+        <li class="nav-item" *ngIf="esInicio">
+          <a class="nav-link" routerLink="/" fragment="contacto" queryParamsHandling="preserve"
+             (click)="cerrarMenu(botonMenu)">Contacto</a>
         </li>
       </ul>
     </div>

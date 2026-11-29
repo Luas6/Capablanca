@@ -1,11 +1,19 @@
-import { TestBed } from '@angular/core/testing';
+import { Component } from '@angular/core';
+import { fakeAsync, TestBed, tick } from '@angular/core/testing';
+import { Router } from '@angular/router';
 import { RouterTestingModule } from '@angular/router/testing';
 import { AppComponent } from './app.component';
 
+@Component({ template: '' })
+class PaginaDePruebaComponent {}
+
 describe('AppComponent', () => {
   beforeEach(() => TestBed.configureTestingModule({
-    imports: [RouterTestingModule],
-    declarations: [AppComponent]
+    imports: [RouterTestingModule.withRoutes([
+      { path: '', component: PaginaDePruebaComponent },
+      { path: 'club', component: PaginaDePruebaComponent }
+    ])],
+    declarations: [AppComponent, PaginaDePruebaComponent]
   }));
 
   it('should create the app', () => {
@@ -20,10 +28,24 @@ describe('AppComponent', () => {
     expect(app.title).toEqual('club-capablanca-salamanca');
   });
 
-  it('should render title', () => {
+  it('muestra Contacto en portada e Inicio en las demás páginas', fakeAsync(() => {
     const fixture = TestBed.createComponent(AppComponent);
+    const router = TestBed.inject(Router);
     fixture.detectChanges();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.content span')?.textContent).toContain('club-capablanca-salamanca app is running!');
-  });
+    const menu: HTMLElement = fixture.nativeElement.querySelector('#navbarNav');
+    const enlace = (texto: string) => Array.from(menu.querySelectorAll('a'))
+      .find(a => a.textContent?.trim() === texto);
+
+    fixture.ngZone!.run(() => router.navigateByUrl('/?origen=prueba#contacto'));
+    tick();
+    fixture.detectChanges();
+    expect(enlace('Contacto')?.getAttribute('href')).toBe('/?origen=prueba#contacto');
+    expect(enlace('Inicio')).toBeUndefined();
+
+    fixture.ngZone!.run(() => router.navigateByUrl('/club'));
+    tick();
+    fixture.detectChanges();
+    expect(enlace('Inicio')?.getAttribute('href')).toBe('/');
+    expect(enlace('Contacto')).toBeUndefined();
+  }));
 });

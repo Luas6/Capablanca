@@ -31,6 +31,7 @@ describe('HomeComponent', () => {
 
     expect(form.method).toBe('post');
     expect(form.action).toBe('https://formsubmit.co/saulmaji@gmail.com');
+    expect(form.querySelector('a[href="mailto:saulmaji@gmail.com"]')).not.toBeNull();
     expect(form.checkValidity()).toBeFalse();
 
     nombre.value = 'Persona de prueba';
