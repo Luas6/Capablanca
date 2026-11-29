@@ -30,7 +30,7 @@ describe('HomeComponent', () => {
     const mensaje = form.elements.namedItem('mensaje') as HTMLTextAreaElement;
 
     expect(form.method).toBe('post');
-    expect(form.action).toBe('https://formsubmit.co/saulmaji@gmail.com');
+    expect(form.action).toBe('https://formspree.io/f/mdegrnzp');
     expect(form.querySelector('a[href="mailto:saulmaji@gmail.com"]')).not.toBeNull();
     expect(form.checkValidity()).toBeFalse();
 
