@@ -24,7 +24,7 @@ export class NoticiasService {
       fuente: 'Chess-Results · Emparejamientos por mesas de la ronda 4',
       fuenteUrl: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=4&SNode=S0',
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
-      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado'],
       imagenes: [
         { url: 'assets/img/blog-equipos-2026-27-ronda-4/integrantes.png', textoAlternativo: 'Jugadores del Capablanca y del Helmántica ante los tableros de la cuarta ronda', pie: 'El Capablanca y el Helmántica, ante los tableros en la cuarta ronda.' },
         { url: 'assets/img/blog-equipos-2026-27-ronda-4/miguel.jpg', textoAlternativo: 'Miguel Gosálvez concentrado ante el tablero, con José Ramón de pie detrás de él', pie: 'Miguel Gosálvez sumó el punto decisivo en el tercer tablero, con José Ramón al fondo vigilando que nos portáramos bien.', vertical: true }
@@ -88,7 +88,7 @@ export class NoticiasService {
       fuente: 'Crónica del Club de Ajedrez Capablanca Salamanca',
       fuenteUrl: 'actualidad',
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
-      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado'],
       imagenes: [
         { url: 'assets/img/blog-equipos-2026-27-ronda-3/integrantes-1.jpeg', textoAlternativo: 'Jugadores frente a sus tableros durante la tercera ronda por equipos', pie: 'El encuentro entre el Capablanca y el Casino, en juego.' },
         { url: 'assets/img/blog-equipos-2026-27-ronda-3/integrantes-2.jpeg', textoAlternativo: 'Vista de la sala de juego con varias partidas en marcha', pie: 'Otra vista de los tableros durante la tercera ronda.' }
