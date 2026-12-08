@@ -1,20 +1,32 @@
 /* ============ CABECERA ============ */
 
 .homenaje__cabecera {
-  text-align: center;
-  margin-bottom: 3.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 280px);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  max-width: 960px;
+  margin: 0 auto clamp(2.5rem, 7vw, 5rem);
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid rgba(201, 171, 99, 0.35);
+  border-radius: 1rem;
+  background-color: var(--azul-profundo);
+}
+
+.homenaje__cabecera .titulo-seccion {
+  font-size: clamp(1.9rem, 4.5vw, 3.4rem);
 }
 
 .homenaje__lead {
   color: rgba(245, 239, 227, 0.85);
   font-size: 1.1rem;
-  max-width: 560px;
-  margin: 0 auto 2rem;
+  max-width: 46ch;
+  margin: 0 auto;
 }
 
 .homenaje__retrato {
-  max-width: 320px;
-  border: 3px solid var(--dorado);
+  width: 100%;
+  border: 1px solid var(--dorado);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
@@ -32,6 +44,11 @@
   text-transform: uppercase;
   margin-bottom: 1.2rem;
   color: var(--marfil);
+}
+
+.bloque-texto__titulo .icono {
+  flex: none;
+  filter: brightness(0) invert(1);
 }
 
 .bloque-texto__titulo--centrado {
@@ -52,7 +69,53 @@
   color: var(--marfil);
 }
 
-/* ============ PROBLEMAS ============ */
+.historia h3 {
+  margin: 1.65rem 0 0.6rem;
+  color: var(--dorado-suave);
+  font-size: clamp(1.12rem, 2.5vw, 1.35rem);
+}
+
+/* ============ PRINCIPIOS Y PROBLEMAS ============ */
+
+.principios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin-bottom: 1rem;
+  list-style: none;
+  counter-reset: principio;
+}
+
+.principios li,
+.problema,
+.partida {
+  min-width: 0;
+  background-color: rgba(10, 23, 48, 0.48);
+  border: 1px solid rgba(245, 239, 227, 0.2);
+  border-radius: 0.75rem;
+  padding: clamp(0.75rem, 2.5vw, 1.4rem);
+}
+
+.principios li::before {
+  counter-increment: principio;
+  content: counter(principio, decimal-leading-zero);
+  color: var(--dorado-suave);
+  font-variant-numeric: tabular-nums;
+}
+
+.principios h3 {
+  font-size: 1.12rem;
+  margin: 0.45rem 0;
+}
+
+.principios p {
+  margin: 0;
+}
+
+.fuente-homenaje {
+  font-size: 0.9rem;
+}
 
 .bloque-texto--problemas {
   text-align: center;
@@ -62,39 +125,43 @@
   justify-content: center;
 }
 
+.problemas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
 .problema {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-bottom: 1rem;
-}
-
-.board {
-  width: 400px;
-  max-width: 100%;
-  align-self: center;
-}
-
-.problema__titulo {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  color: var(--marfil);
-  font-weight: bold;
-  margin: 1rem 0 0.3rem;
-}
-
-.problema__enunciado {
-  color: rgba(245, 239, 227, 0.75);
-  font-size: 0.9rem;
   margin: 0;
 }
 
-.problema__separador {
-  border: 0;
-  border-top: 1px solid rgba(245, 239, 227, 0.25);
-  width: 70%;
-  margin: 2.2rem auto;
+.problema figcaption p {
+  font-size: 0.92rem;
+  margin-bottom: 0.8rem;
+}
+
+.board {
+  width: min(100%, 420px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+}
+
+.problema__titulo {
+  font-size: 1.1rem;
+  margin: 0 0 0.3rem;
+}
+
+.problema details {
+  margin-top: 0.6rem;
+}
+
+.problema summary {
+  color: var(--dorado-suave);
+  cursor: pointer;
+}
+
+.problema details p {
+  margin: 0.45rem 0 0;
 }
 
 /* ============ PARTIDAS ============ */
@@ -106,7 +173,8 @@
 }
 
 .partida {
-  margin-bottom: 2.8rem;
+  margin-bottom: 1.4rem;
+  container-type: inline-size;
 }
 
 .partida__titulo {
@@ -121,11 +189,34 @@
   margin-bottom: 1rem;
 }
 
+.partida__visor iframe {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 67cqw, 530px);
+  border: 0;
+  border-radius: 0.4rem;
+}
+
+/* Lichess coloca las jugadas debajo del tablero cuando su visor mide 450 px o menos. */
+@container (max-width: 450px) {
+  .partida__visor iframe {
+    height: calc(100cqw + 160px);
+  }
+}
+
+.videos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
 /* ============ RESPONSIVE ============ */
 
 @media (max-width: 767.98px) {
   .homenaje__cabecera {
-    margin-bottom: 2.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
   }
 
   .homenaje__retrato {
@@ -140,13 +231,8 @@
     font-size: 1.2rem;
   }
 
-  .board {
-    width: 320px;
-  }
-}
-
-@media (min-width: 1200px) {
-  .board {
-    width: 500px;
+  .problemas,
+  .videos {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
