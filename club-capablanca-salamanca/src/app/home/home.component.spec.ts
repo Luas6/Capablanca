@@ -23,6 +23,18 @@ describe('HomeComponent', () => {
     expect(component).toBeTruthy();
   });
 
+  it('ordena las acciones del banner por prioridad y conserva sus destinos', () => {
+    const banner: HTMLElement = fixture.nativeElement.querySelector('.hero__acciones');
+    const enlaces = Array.from(banner.querySelectorAll('a'));
+
+    expect(enlaces.map(enlace => enlace.textContent?.trim())).toEqual([
+      'Últimas noticias', 'Contacto', 'Conoce el club'
+    ]);
+    expect(enlaces.map(enlace => enlace.getAttribute('href'))).toEqual([
+      '/actualidad', '/#contacto', '/club'
+    ]);
+  });
+
   it('valida los campos de contacto y configura el envío por correo', () => {
     const form: HTMLFormElement = fixture.nativeElement.querySelector('#contacto form');
     const nombre = form.elements.namedItem('nombre') as HTMLInputElement;

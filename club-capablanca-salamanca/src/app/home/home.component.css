@@ -50,6 +50,37 @@
   flex-wrap: wrap;
 }
 
+.hero__noticias {
+  background-color: var(--dorado-suave);
+  border-color: var(--dorado-suave);
+  color: var(--azul-profundo);
+}
+
+.hero__noticias:hover,
+.hero__noticias:focus {
+  background-color: var(--marfil);
+  border-color: var(--marfil);
+  color: var(--azul-profundo);
+}
+
+.hero__enlace-club {
+  background-color: #fff;
+  border-color: #fff;
+  color: var(--azul-profundo);
+}
+
+.hero__enlace-club:hover,
+.hero__enlace-club:focus {
+  background-color: var(--marfil);
+  border-color: var(--marfil);
+  color: var(--azul-profundo);
+}
+
+.hero__acciones .btn-capablanca:focus-visible {
+  outline: 2px solid var(--marfil);
+  outline-offset: 3px;
+}
+
 /* ============ PRESENTACIÓN ============ */
 
 .presentacion {
