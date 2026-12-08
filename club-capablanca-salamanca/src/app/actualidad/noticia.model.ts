@@ -9,7 +9,8 @@ export interface Noticia {
   fecha: string;
   autor: string;
   fuente: string;
-  fuenteUrl: string;
+  fuenteUrl?: string;
+  enlacesInteres?: { texto: string; url: string }[];
   etiquetas: string[];
   categorias: CategoriaNoticia[];
   imagenes?: { url: string; textoAlternativo: string; pie: string; vertical?: boolean }[];

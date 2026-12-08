@@ -34,10 +34,19 @@
             </div>
             <p class="articulo__fuente">
               Fuente original:
-              <a [href]="noticia.fuenteUrl" target="_blank" rel="noopener noreferrer">
+              <a *ngIf="noticia.fuenteUrl; else fuenteSinEnlace" [href]="noticia.fuenteUrl" target="_blank" rel="noopener noreferrer">
                 {{ noticia.fuente }}
               </a>
+              <ng-template #fuenteSinEnlace>{{ noticia.fuente }}</ng-template>
             </p>
+            <ng-container *ngIf="noticia.enlacesInteres?.length">
+              <h2 class="h5 mt-3">Enlaces de interés</h2>
+              <ul class="articulo__fuente mb-0">
+                <li *ngFor="let enlace of noticia.enlacesInteres">
+                  <a [href]="enlace.url" target="_blank" rel="noopener noreferrer">{{ enlace.texto }}</a>
+                </li>
+              </ul>
+            </ng-container>
           </footer>
         </article>
 

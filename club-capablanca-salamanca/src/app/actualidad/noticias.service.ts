@@ -8,6 +8,40 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 14,
+      slug: 'capablanca-vii-torneo-pablo-de-unamuno-2026',
+      titulo: 'Cinco jugadores del Capablanca en el VII Torneo de Ajedrez Pablo de Unamuno',
+      extracto: 'Francisco Tabernero, José Ramón Martín, Javier Ángel Sánchez, Saúl Matías y Luis Martín representaron al club en el Colegio Arzobispo Fonseca.',
+      contenido: [
+        'El Capablanca jugó en casa este puente de diciembre: cinco de nuestros jugadores participaron en el VII Torneo de Ajedrez Pablo de Unamuno, celebrado del 5 al 8 de diciembre en la Sala de las Pinturas del Colegio Arzobispo Fonseca. Francisco Tabernero Estévez, José Ramón Martín Álvarez, Javier Ángel Sánchez Martín, Saúl Matías Jiménez y Luis Martín Mateos representaron al club en una de las citas del calendario salmantino.',
+        'El abierto se disputó a siete rondas por sistema suizo, con 90 minutos por jugador y 30 segundos de incremento por jugada. Luis Martín Mateos fue el mejor clasificado del Capablanca: acabó 25.º con 4 puntos de 7, un rendimiento de 1986 y una subida de 14,4 puntos de Elo FIDE. Su recorrido incluyó dos cruces con titulados: en la segunda ronda se midió al maestro internacional Marcos Lianes García, que acabaría ganando el torneo, y en la quinta al maestro FIDE Ignacio Bajo Gutiérrez.',
+        'Saúl Matías Jiménez protagonizó la mayor subida de Elo del club, con 27,4 puntos. Abrió el torneo con tablas ante Roberto Mazo Fernández, de 2022 de Elo, y en la tercera ronda se enfrentó al candidato a maestro Saúl Pérez Núñez. Cerró con dos victorias consecutivas, 3,5 puntos de 7 y un rendimiento de 1828, por encima de los 1651 con los que empezó.',
+        'Javier Ángel Sánchez Martín sumó 2,5 puntos. Ganó a Daniela Garrido Ajates y encadenó dos tablas ante Sergio Sánchez Martín y Emilio Emilov Chalev, ambos con mayor Elo. José Ramón Martín Álvarez terminó con 2 puntos y venció a José María Ullán Blanco en la sexta ronda.',
+        'Francisco Tabernero Estévez disputó en Fonseca su primer torneo de partidas lentas. Terminó con 2 puntos y cerró su debut con una victoria frente a José María Ullán Blanco en la última ronda.',
+        'Jugar en Fonseca tiene un aliciente que no se mide en puntos: sentarse ante el tablero en un lugar ligado a la historia de la Universidad de Salamanca. El torneo recuerda a Pablo de Unamuno, que en 1944 venció al campeón mundial Alexander Alekhine en una simultánea en el Casino de Salamanca. Ocho décadas después, es una alegría seguir jugando y compartiendo ajedrez en la misma ciudad.'
+      ],
+      fecha: '8 de diciembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Info64 · Ficha del torneo',
+      fuenteUrl: 'https://info64.org/vii-torneo-de-ajedrez-pablo-de-unamuno',
+      enlacesInteres: [
+        { texto: 'FECLA · Convocatoria del torneo', url: 'https://fecla.es/2026/10/19/vii-torneo-de-ajedrez-pablo-de-unamuno/' },
+        { texto: 'Info64 · Clasificación final', url: 'https://info64.org/vii-torneo-de-ajedrez-pablo-de-unamuno/standings' }
+      ],
+      etiquetas: ['Ajedrez', 'Salamanca', 'Pablo de Unamuno', 'Fonseca', '2026'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Individual'],
+      imagenes: [
+        { url: 'assets/img/pablo-unamuno-vii/fonseca-claustro.jpg', textoAlternativo: 'Claustro del Colegio Arzobispo Fonseca de Salamanca', pie: 'El Colegio Arzobispo Fonseca, sede del torneo.' },
+        { url: 'assets/img/pablo-unamuno-vii/francisco.jpeg', textoAlternativo: 'Francisco Tabernero durante el torneo', pie: 'Francisco Tabernero en Fonseca.', vertical: true },
+        { url: 'assets/img/pablo-unamuno-vii/ramon.jpg', textoAlternativo: 'José Ramón Martín durante el torneo', pie: 'José Ramón Martín en el Pablo de Unamuno.' },
+        { url: 'assets/img/pablo-unamuno-vii/javier-angel.jpeg', textoAlternativo: 'Javier Ángel Sánchez durante el torneo', pie: 'Javier Ángel Sánchez en Fonseca.', vertical: true },
+        { url: 'assets/img/pablo-unamuno-vii/luis.jpg', textoAlternativo: 'Luis Martín Mateos durante el torneo', pie: 'Luis Martín Mateos, el mejor clasificado del club.' },
+        { url: 'assets/img/pablo-unamuno-vii/luisii.jpg', textoAlternativo: 'Otra fotografía de Luis Martín Mateos durante el torneo', pie: 'Luis Martín Mateos en otra de las rondas.' },
+        { url: 'assets/img/pablo-unamuno-vii/ramonii.jpg', textoAlternativo: 'Otra fotografía de José Ramón Martín durante el torneo', pie: 'José Ramón Martín durante una de las rondas.' },
+        { url: 'assets/img/pablo-unamuno-vii/ramoniii.jpeg', textoAlternativo: 'José Ramón Martín en otra imagen del torneo', pie: 'José Ramón Martín en la Sala de las Pinturas.', vertical: true }
+      ]
+    },
+    {
       id: 13,
       slug: 'torneo-equipos-salamanca-2026-ronda-4-capablanca-helmantica',
       titulo: 'El Capablanca vence 2½–1½ al Helmántica y se coloca segundo',
@@ -23,6 +57,9 @@ export class NoticiasService {
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Chess-Results · Emparejamientos por mesas de la ronda 4',
       fuenteUrl: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=4&SNode=S0',
+      enlacesInteres: [
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos', url: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=46' }
+      ],
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
       categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado'],
       imagenes: [
@@ -44,6 +81,10 @@ export class NoticiasService {
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Chess-Results · Ficha del torneo',
       fuenteUrl: 'https://s1.chess-results.com/tnr1539144.aspx?lan=2&flag=30&turdet=YES&SNode=S0',
+      enlacesInteres: [
+        { texto: 'Chess-Results · Clasificación final del maratón de blitz', url: 'https://s1.chess-results.com/tnr1539144.aspx?lan=2&art=1' },
+        { texto: 'FECLA · Convocatoria del maratón de blitz en Tiñosillos', url: 'https://fecla.es/2026/10/28/aevum-chess-avila-fuego-maraton-de-blitz-en-tinosillos-28-de-noviembre/' }
+      ],
       etiquetas: ['Ajedrez', 'Tiñosillos', 'Ávila', 'Blitz', 'Sub-16'],
       categorias: ['Crónicas', 'Torneos', 'Éxitos', 'Individual', 'Destacado'],
       imagenes: [
@@ -65,6 +106,10 @@ export class NoticiasService {
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Info64 · Ficha del torneo',
       fuenteUrl: 'https://info64.org/i-torneo-de-ajedrez-sub-2400-zamora-la-bien-cercada',
+      enlacesInteres: [
+        { texto: 'Info64 · Clasificación final del abierto de Zamora', url: 'https://info64.org/i-torneo-de-ajedrez-sub-2400-zamora-la-bien-cercada/standings' },
+        { texto: 'FECLA · Crónica del abierto de Zamora', url: 'https://fecla.es/2026/12/01/david-alvarez-nistal-gana-el-i-torneo-sub-2400-zamora-la-bien-cercada/' }
+      ],
       etiquetas: ['Ajedrez', 'Zamora', 'Sub-2400', '2026'],
       categorias: ['Crónicas', 'Torneos', 'Individual'],
       imagenes: [
@@ -86,7 +131,10 @@ export class NoticiasService {
       fecha: '22 de noviembre de 2026',
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Crónica del Club de Ajedrez Capablanca Salamanca',
-      fuenteUrl: 'actualidad',
+      enlacesInteres: [
+        { texto: 'Chess-Results · Resultados por tablero de la tercera ronda', url: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=3&SNode=S0' },
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos', url: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=46' }
+      ],
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
       categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado'],
       imagenes: [
@@ -109,7 +157,6 @@ export class NoticiasService {
       fecha: '18 de noviembre de 2026',
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Club de Ajedrez Capablanca Salamanca',
-      fuenteUrl: '/actualidad',
       etiquetas: ['Ajedrez', 'Salamanca', 'Bar La Isla', 'Macondo', '2026'],
       categorias: ['Crónicas', 'Torneos', 'Éxitos', 'Actualidad Salamanca', 'Individual', 'Destacado'],
       imagenes: [
@@ -138,7 +185,10 @@ export class NoticiasService {
       fecha: '15 de noviembre de 2026',
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Chess-Results · Emparejamientos por mesas de la ronda 2',
-      fuenteUrl: 'https://s1.chess-results.com/tnr1525880.aspx?lan=2&art=3&rd=2&SNode=S0',
+      fuenteUrl: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=2&SNode=S0',
+      enlacesInteres: [
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos', url: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=46' }
+      ],
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
       categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
       imagenes: [
@@ -163,6 +213,10 @@ export class NoticiasService {
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'MARCA · Vallejo, ganador del IX Festival Salamanca Cuna del Ajedrez Moderno',
       fuenteUrl: 'https://www.marca.com/ajedrez/2026/11/14/vallejo-brillante-ganador-ix-festival-salamanca-cuna-ajedrez-moderno.html',
+      enlacesInteres: [
+        { texto: 'Info64 · Clasificación final del Magistral', url: 'https://info64.org/ix-festival-internacional-de-ajedrez-salamanca-cuna-del-ajedrez-moderno/standings' },
+        { texto: 'Universidad de Salamanca · Crónica de la victoria de Paco Vallejo', url: 'https://comunicacion.usal.es/paco-vallejo-vencedor-del-torneo-del-ix-festival-ajedrez-salamanca-cuna-del-ajedrez-moderno' }
+      ],
       etiquetas: ['Ajedrez', 'Salamanca', 'Festival', '2026'],
       categorias: ['Actualidad Salamanca']
     },
@@ -181,6 +235,10 @@ export class NoticiasService {
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Info64 · Clasificación del IX Festival Internacional de Ajedrez Salamanca (blitz)',
       fuenteUrl: 'https://info64.org/ix-festival-internacional-de-ajedrez-salamanca-cuna-del-ajedrez-moderno-blitz/standings',
+      enlacesInteres: [
+        { texto: 'Info64 · Ficha y participantes del blitz', url: 'https://info64.org/ix-festival-internacional-de-ajedrez-salamanca-cuna-del-ajedrez-moderno-blitz' },
+        { texto: 'Info64 · Partidas y resultados de Luis Martín Mateos', url: 'https://info64.org/ix-festival-internacional-de-ajedrez-salamanca-cuna-del-ajedrez-moderno-blitz/martin-mateos-luis' }
+      ],
       etiquetas: ['Ajedrez', 'Salamanca', 'Blitz', '2026'],
       categorias: ['Torneos', 'Éxitos', 'Actualidad Salamanca', 'Individual', 'Destacado'],
       imagenes: [
@@ -205,6 +263,10 @@ export class NoticiasService {
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Info64 · XXXII Torneo de Santa Teresa, Memorial Félix García Ares',
       fuenteUrl: 'https://info64.org/xxxii-torneo-de-santa-teresa-memorial-felix-garcia-ares',
+      enlacesInteres: [
+        { texto: 'Info64 · Clasificación final del Memorial Félix García Ares', url: 'https://info64.org/xxxii-torneo-de-santa-teresa-memorial-felix-garcia-ares/standings' },
+        { texto: 'Deportes Ávila · Previa del XXXII Torneo de Santa Teresa', url: 'https://deportesavila.es/el-xxxii-torneo-de-santa-teresa-promete-emocion-y-competitividad-en-avila' }
+      ],
       etiquetas: ['Ajedrez', 'Ávila', 'Torneos', '2026'],
       categorias: ['Crónicas', 'Torneos', 'Individual'],
       imagenes: [
@@ -227,7 +289,10 @@ export class NoticiasService {
       fecha: '24 de octubre de 2026',
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Chess-Results · Emparejamientos por mesas, ronda 1',
-      fuenteUrl: 'https://s3.chess-results.com/tnr1525880.aspx?lan=2&art=3&rd=1&SNode=S0',
+      fuenteUrl: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=1&SNode=S0',
+      enlacesInteres: [
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos', url: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=46' }
+      ],
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
       categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
       imagenes: [
@@ -249,8 +314,11 @@ export class NoticiasService {
       fecha: '17 de octubre de 2026',
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Club de Ajedrez Capablanca Salamanca',
-      fuenteUrl: '/actualidad',
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', '2026/27'],
+      enlacesInteres: [
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos', url: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=46' },
+        { texto: 'Chess-Results · Emparejamientos de todas las rondas', url: 'https://s1.chess-results.com/tnr1543174.aspx?lan=2&art=2' }
+      ],
       categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos'],
       imagenes: [
         { url: 'assets/img/blog-salamanca-rapidas-equipos-17-10-2026/miembros-capablaca-equipo.jpeg', textoAlternativo: 'Integrantes del equipo Capablanca en el Campeonato por Equipos Provincial de Salamanca', pie: 'El equipo del Club Capablanca, presente en el Campeonato por Equipos Provincial 2026/27.' },
@@ -272,6 +340,9 @@ export class NoticiasService {
       autor: 'Jorge Holguera Illera',
       fuente: 'La Gaceta de Salamanca',
       fuenteUrl: 'https://www.lagacetadesalamanca.es/provincia/samuel-matias-jimenez-corona-campeon-iii-campeonato-20260907175430-ga.html',
+      enlacesInteres: [
+        { texto: 'SALAMANCArtv AL DÍA · Crónica del III Torneo de Ajedrez de Macotera', url: 'https://salamancartvaldia.es/noticia/2026-09-07-buen-ambiente-y-partidas-de-nivel-protagonizan-el-iii-torneo-de-ajedrez-de-macotera-397076' }
+      ],
       etiquetas: ['Ajedrez', 'Macotera', 'Peñaranda y Las Villas', 'Salamanca'],
       categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado'],
       imagenes: [
@@ -294,6 +365,10 @@ export class NoticiasService {
       autor: 'FECLA',
       fuente: 'FECLA - Federación Castellano-Leonesa de Ajedrez',
       fuenteUrl: 'https://fecla.es/2025/09/11/campeonato-espana-por-tramos-de-elo-2025/',
+      enlacesInteres: [
+        { texto: 'Info64 · Clasificación final del tramo sub-2000', url: 'https://info64.org/ce-tramos-elo-2000-2025/standings' },
+        { texto: 'FEDA · Resultados del Campeonato de España por tramos', url: 'https://feda.org/?noticia=campeones-de-espana-de-aficionados-por-tramo-de-elo-2025' }
+      ],
       etiquetas: ['Ajedrez', 'Campeonato de España', 'Elo', 'Salamanca'],
       categorias: ['Torneos', 'Éxitos', 'Individual', 'Destacado'],
       imagenes: [
