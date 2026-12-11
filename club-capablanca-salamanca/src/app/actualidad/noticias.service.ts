@@ -8,6 +8,57 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 15,
+      slug: 'sindarov-campeon-mundial-ajedrez-2026-gukesh',
+      titulo: 'Javokhir Sindarov, nuevo campeón del mundo de ajedrez tras vencer a Gukesh',
+      extracto: 'El uzbeko se impuso por 7½–5½ en Ginebra: ganó tres partidas, Gukesh una y las otras nueve acabaron en tablas.',
+      contenido: [
+        'Javokhir Sindarov es el nuevo campeón del mundo de ajedrez clásico. El gran maestro uzbeko destronó al indio Gukesh Dommaraju por 7½–5½ y selló el título el 10 de diciembre de 2026 con unas tablas en la decimotercera partida. A los 21 años y dos días, se convirtió en el 19.º campeón mundial absoluto y en el primero de Uzbekistán. Solo Gukesh, que conquistó el título a los 18 años en 2024 frente a Ding Liren, lo logró a una edad más temprana.',
+        'Las partidas se jugaron del 24 de noviembre al 10 de diciembre en la Fondation Martin Bodmer, en Cologny, junto a Ginebra (Suiza), un museo y biblioteca que alberga una importante colección de manuscritos. La ceremonia inaugural se celebró en el Palacio de las Naciones. El formato preveía hasta 14 partidas clásicas: ganaba el primero en alcanzar 7½ puntos y un 7–7 habría llevado a desempates. Con tres victorias de Sindarov, una de Gukesh y nueve tablas, no hicieron falta ni la última partida ni el desempate. La bolsa de premios ascendió a 2,5 millones de dólares.',
+        'El duelo empezó con cuatro tablas y ya dejó pistas sobre la preparación de ambos. Con negras, Gukesh recurrió dos veces a la berlinesa de la apertura española, en la primera y la tercera partida, pero tomó caminos distintos: la primera entró en el conocido final sin damas del «muro de Berlín»; en la tercera apareció la variante Cordel. Con blancas, el indio probó el sistema Londres en la segunda y el ataque moderno contra la Petrov en la cuarta. El 2–2 duró hasta que Sindarov cambió de primer movimiento.',
+        'Partida 5 · Sindarov gana con blancas (3–2). El uzbeko eligió 1.Cf3 y montó un ataque indio de rey. Su peón de h6 acabó siendo más importante en el final que en el ataque: tras 31…Dd2?, Gukesh ofreció un cambio de damas que dejó a sus torres atadas a la defensa. Sindarov activó el rey y acabó creando otro peón pasado, esta vez en la columna e. Gukesh abandonó tras 47.e7.',
+        'Partida 6 · Sindarov gana con negras (4–2). Un día después, el aspirante no se limitó a proteger su ventaja. Respondió a 1.e4 con una siciliana y eligió el Dragón hiperacelerado con 2…g6. La jugada 13…Txf3! entregó una torre por un caballo para desorganizar la defensa blanca. Sindarov evitó una posible repetición con 19…Ca5 y mantuvo la iniciativa hasta que Gukesh abandonó en la jugada 25.',
+        'Las cuatro partidas siguientes acabaron en tablas, pero no se parecieron entre sí. Con negras, Gukesh eligió la francesa en la séptima, en la que Sindarov jugó la variante del cambio, y la defensa Moderna en la novena. Con blancas, el indio abrió con 1.c4 en la octava y Sindarov respondió con la inglesa simétrica; en la décima, Gukesh volvió a enfrentarse a la Petrov, esta vez con 5.Cc3. La diferencia seguía siendo de dos puntos (6–4), aunque en esa décima partida Gukesh tuvo ocasiones de recortar distancias.',
+        'Partida 11 · Gukesh gana con negras (6–5). Sindarov repitió 1.Cf3 y el esquema del ataque indio de rey, pero esta vez Gukesh organizó el centro con …c6 y …e5. El indio llegó a un final de torres con un peón de más y el rey activo. Sindarov conservaba opciones de tablas hasta 54.Tc4?; a partir de ahí, Gukesh hizo valer su ventaja y volvió a situarse a un punto, con tres partidas aún previstas.',
+        'Partida 12 · Sindarov gana con negras (7–5). El día que cumplía 21 años, el uzbeko repitió la Petrov y se desvió de la décima partida con 6…Cc6 y 7…Af5. Se hizo con la columna e mientras el rey blanco quedaba expuesto. El remate fue 33…De2+!: Sindarov ofreció la dama y Gukesh abandonó ante las amenazas de mate o de pérdida decisiva de material. La respuesta a su única derrota lo dejó a medio punto de la corona.',
+        'Partida 13 · Las tablas del título (7½–5½). Sindarov tenía blancas y escogió la Alapin contra la siciliana (1.e4 c5 2.c3). Gukesh necesitaba ganar para forzar la decimocuarta y consiguió presionar con 24…c5. Más tarde llegó a coronar su peón de d, pero la nueva dama cayó dos jugadas después. Aún quedaba un final de dama contra dama y alfil: Sindarov encontró recursos como 59.h4 y resistió los jaques hasta que se acordaron las tablas, después de más de cinco horas de juego.',
+        'Sindarov se ganó el derecho a disputar el título con 10 puntos de 14 y sin perder una partida en el Torneo de Candidatos de Chipre. En Ginebra demostró que podía ganar de tres maneras distintas: convirtiendo un final de torres, atacando con un sacrificio de calidad y rematando con una entrega de dama. Para quienes quieran estudiar el encuentro, las partidas 5, 6 y 12 ofrecen tres buenas lecciones; la 13 añade una cuarta, sobre cómo defender una posición incómoda cuando medio punto lo decide todo.'
+      ],
+      fecha: '10 de diciembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'World Chess · Resultados, sede y formato del Mundial 2026',
+      fuenteUrl: 'https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship',
+      enlacesInteres: [
+        { texto: 'FIDE · Crónica de la partida 13 y proclamación de Sindarov', url: 'https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/' },
+        { texto: 'FIDE · Partida 5: primera victoria de Sindarov', url: 'https://www.fide.com/salesforce-fide-world-championship-match-2026-game-5-sindarov-strikes-first-as-gukesh-blunders/' },
+        { texto: 'FIDE · Partida 6: sacrificio de calidad', url: 'https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory/' },
+        { texto: 'FIDE · Partida 11: victoria de Gukesh', url: 'https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/' },
+        { texto: 'FIDE · Partida 12: Sindarov vuelve a ganar', url: 'https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/' },
+        { texto: 'Lichess · Reproducir las 13 partidas del Mundial', url: 'https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn' }
+      ],
+      etiquetas: ['Mundial de ajedrez', 'Sindarov', 'Gukesh', 'Ginebra', '2026'],
+      categorias: ['Crónicas', 'Torneos', 'Individual', 'Destacado'],
+      partidas: [
+        { blancas: 'Sindarov', apertura: 'Española, muro de Berlín', resultado: '½–½', marcador: '½–½' },
+        { blancas: 'Gukesh', apertura: 'Sistema Londres', resultado: '½–½', marcador: '1–1' },
+        { blancas: 'Sindarov', apertura: 'Española, berlinesa (Cordel)', resultado: '½–½', marcador: '1½–1½' },
+        { blancas: 'Gukesh', apertura: 'Petrov, ataque moderno', resultado: '½–½', marcador: '2–2' },
+        { blancas: 'Sindarov', apertura: 'Ataque indio de rey', resultado: '1–0', marcador: '3–2' },
+        { blancas: 'Gukesh', apertura: 'Siciliana, Dragón hiperacelerado', resultado: '0–1', marcador: '4–2' },
+        { blancas: 'Sindarov', apertura: 'Francesa, variante del cambio', resultado: '½–½', marcador: '4½–2½' },
+        { blancas: 'Gukesh', apertura: 'Inglesa simétrica', resultado: '½–½', marcador: '5–3' },
+        { blancas: 'Sindarov', apertura: 'Defensa Moderna', resultado: '½–½', marcador: '5½–3½' },
+        { blancas: 'Gukesh', apertura: 'Petrov, ataque Nimzowitsch', resultado: '½–½', marcador: '6–4' },
+        { blancas: 'Sindarov', apertura: 'Ataque indio de rey', resultado: '0–1', marcador: '6–5' },
+        { blancas: 'Gukesh', apertura: 'Petrov, ataque Nimzowitsch', resultado: '0–1', marcador: '7–5' },
+        { blancas: 'Sindarov', apertura: 'Siciliana, variante Alapin', resultado: '½–½', marcador: '7½–5½' }
+      ],
+      imagenes: [
+        { url: 'assets/img/sindarov-world-champion/enfrentamiento.webp', textoAlternativo: 'Javokhir Sindarov y Gukesh Dommaraju frente a frente ante el tablero del Mundial', pie: 'Sindarov (izquierda) y Gukesh (derecha) durante el Mundial de Ginebra.' },
+        { url: 'assets/img/sindarov-world-champion/SIndarov.jpg', textoAlternativo: 'Javokhir Sindarov concentrado mientras mueve una pieza blanca', pie: 'Javokhir Sindarov, nuevo campeón mundial de ajedrez clásico.' }
+      ]
+    },
+    {
       id: 14,
       slug: 'capablanca-vii-torneo-pablo-de-unamuno-2026',
       titulo: 'Cinco jugadores del Capablanca en el VII Torneo de Ajedrez Pablo de Unamuno',

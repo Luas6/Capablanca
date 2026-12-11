@@ -20,6 +20,32 @@
           <div class="articulo__cuerpo">
             <p class="articulo__entradilla">{{ noticia.contenido[0] }}</p>
             <p *ngFor="let parrafo of noticia.contenido.slice(1)">{{ parrafo }}</p>
+            <section *ngIf="noticia.partidas as partidas" class="mt-4" aria-labelledby="partidas-titulo">
+              <h2 id="partidas-titulo" class="h5">El Mundial, partida a partida</h2>
+              <div class="table-responsive" role="region" aria-labelledby="partidas-titulo" tabindex="0">
+                <table class="table table-sm articulo__partidas">
+                  <caption>El resultado se lee blancas–negras; el marcador acumulado, Sindarov–Gukesh.</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">N.º</th>
+                      <th scope="col">Blancas</th>
+                      <th scope="col">Apertura</th>
+                      <th scope="col">Resultado</th>
+                      <th scope="col">Marcador</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr *ngFor="let partida of partidas; index as i">
+                      <th scope="row">{{ i + 1 }}</th>
+                      <td>{{ partida.blancas }}</td>
+                      <td>{{ partida.apertura }}</td>
+                      <td class="text-nowrap">{{ partida.resultado }}</td>
+                      <td class="text-nowrap">{{ partida.marcador }}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
             <figure *ngFor="let imagen of noticia.imagenes" class="articulo__imagen">
               <img [src]="imagen.url" [alt]="imagen.textoAlternativo" class="img-fluid" [class.articulo__imagen--vertical]="imagen.vertical">
               <figcaption>{{ imagen.pie }}</figcaption>

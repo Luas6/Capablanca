@@ -51,6 +51,21 @@
   color: var(--azul-capablanca);
 }
 
+.articulo__partidas {
+  min-width: 24rem;
+  font-size: 0.9rem;
+}
+
+.articulo__partidas thead th {
+  background-color: var(--marfil);
+  color: var(--azul-capablanca);
+}
+
+.articulo__cuerpo .table-responsive:focus-visible {
+  outline: 2px solid var(--azul-capablanca);
+  outline-offset: 2px;
+}
+
 .articulo__imagen {
   margin: 2rem 0;
 }

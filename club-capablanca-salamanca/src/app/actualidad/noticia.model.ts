@@ -13,5 +13,6 @@ export interface Noticia {
   enlacesInteres?: { texto: string; url: string }[];
   etiquetas: string[];
   categorias: CategoriaNoticia[];
+  partidas?: { blancas: string; apertura: string; resultado: '1–0' | '0–1' | '½–½'; marcador: string }[];
   imagenes?: { url: string; textoAlternativo: string; pie: string; vertical?: boolean }[];
 }

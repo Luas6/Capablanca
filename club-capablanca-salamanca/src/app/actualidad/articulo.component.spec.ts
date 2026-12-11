@@ -47,5 +47,18 @@ describe('Enlaces de interés de Actualidad', () => {
     const pie = harness.routeNativeElement?.querySelector('footer');
     expect(pie?.textContent).toContain('Club de Ajedrez Capablanca Salamanca');
     expect(pie?.querySelector('h2, a')).toBeNull();
+    expect(harness.routeNativeElement?.querySelector('.articulo__partidas')).toBeNull();
+  });
+
+  it('muestra las trece partidas del Mundial, el marcador final y las fotos', async () => {
+    const harness = await RouterTestingHarness.create('/actualidad/sindarov-campeon-mundial-ajedrez-2026-gukesh');
+    const articulo = harness.routeNativeElement;
+    const filas = articulo?.querySelectorAll('.articulo__partidas tbody tr');
+
+    expect(articulo?.querySelector('h1')?.textContent).toContain('Javokhir Sindarov');
+    expect(filas?.length).toBe(13);
+    expect(filas?.[5].textContent).toContain('Dragón hiperacelerado');
+    expect(filas?.[12].textContent).toContain('7½–5½');
+    expect(articulo?.querySelectorAll('figure img').length).toBe(2);
   });
 });
