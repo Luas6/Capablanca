@@ -8,6 +8,7 @@ import { JoseRaulCapablancaComponent } from './jose-raul-capablanca/jose-raul-ca
 import { ActualidadComponent } from './actualidad/actualidad.component';
 import { ArticuloComponent } from './actualidad/articulo.component';
 import { ClubComponent } from './club/club.component';
+import { SuscripcionComponent } from './actualidad/suscripcion.component';
 
 @NgModule({
   declarations: [
@@ -20,7 +21,8 @@ import { ClubComponent } from './club/club.component';
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    SuscripcionComponent
   ],
   providers: [],
   bootstrap: [AppComponent]

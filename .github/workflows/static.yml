@@ -31,9 +31,13 @@ jobs:
         working-directory: club-capablanca-salamanca
 
       - name: 🏗️ Compilar la app Angular
-        run: |
-          npm run build -- --output-path=dist --base-href="/"
-          cp dist/index.html dist/404.html
+        run: npm run build -- --output-path=dist --base-href="/"
+        working-directory: club-capablanca-salamanca
+
+      - name: Generar RSS y enlaces directos
+        run: npm run prepare:pages -- dist
+        env:
+          SUBSCRIPTION_FORM_URL: ${{ vars.SUBSCRIPTION_FORM_URL }}
         working-directory: club-capablanca-salamanca
 
       - name: Setup Pages

@@ -3,6 +3,7 @@ import { RouterTestingModule } from '@angular/router/testing';
 
 import { HomeComponent } from './home.component';
 import { NoticiasService } from '../actualidad/noticias.service';
+import { SuscripcionComponent } from '../actualidad/suscripcion.component';
 
 describe('HomeComponent', () => {
   let component: HomeComponent;
@@ -11,7 +12,7 @@ describe('HomeComponent', () => {
   beforeEach(() => {
     TestBed.configureTestingModule({
       declarations: [HomeComponent],
-      imports: [RouterTestingModule],
+      imports: [RouterTestingModule, SuscripcionComponent],
       providers: [NoticiasService]
     });
     fixture = TestBed.createComponent(HomeComponent);

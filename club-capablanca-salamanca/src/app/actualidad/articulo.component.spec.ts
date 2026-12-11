@@ -4,12 +4,13 @@ import { provideRouter, RouterModule } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { ArticuloComponent } from './articulo.component';
 import { NoticiasService } from './noticias.service';
+import { SuscripcionComponent } from './suscripcion.component';
 
 describe('Enlaces de interés de Actualidad', () => {
   beforeEach(() => {
     TestBed.configureTestingModule({
       declarations: [ArticuloComponent],
-      imports: [CommonModule, RouterModule],
+      imports: [CommonModule, RouterModule, SuscripcionComponent],
       providers: [
         { provide: APP_BASE_HREF, useValue: '/Capablanca/' },
         provideRouter([{ path: 'actualidad/:slug', component: ArticuloComponent }])

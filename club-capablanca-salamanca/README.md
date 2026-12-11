@@ -14,6 +14,16 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
+## Noticias por correo
+
+El despliegue ejecuta `npm run prepare:pages -- dist` después de compilar. Genera `feed.xml` y un `index.html` para Actualidad y para cada crónica, de modo que sus enlaces funcionan al abrirlos directamente. El RSS se genera desde `NoticiasService`: no hay que actualizar otra lista. Cada noticia nueva debe recibir un `id` numérico nuevo; conserva ese `id` si corriges la noticia para no generar otro aviso.
+
+La variable de repositorio `SUBSCRIPTION_FORM_URL` acepta la URL pública `/exec` de Apps Script. Si está vacía, la web publica el RSS pero no muestra el botón de suscripción. No guarda correos ni credenciales de Google. Con una compilación local con `--base-href /Capablanca/` se puede ejecutar `npm run prepare:pages` para generar los archivos en `dist/club-capablanca-salamanca`.
+
+Prueba del proceso: `node --test scripts/preparar-pages.test.cjs`.
+
+Para autorizar y desplegar el formulario de Gmail, sigue la [guía de Apps Script](../suscripciones-google/README.md). Primero publica la web sin configurar el formulario: la inicialización de Apps Script necesita que el RSS público ya responda.
+
 ## Running unit tests
 
 Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
