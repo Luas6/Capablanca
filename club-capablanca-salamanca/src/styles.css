@@ -14,6 +14,8 @@
   --tinta: #2c2a26;
   --gris-suave: #6b675f;
   --linea: #ddd3bf;
+  --texto-pequeno: 0.875rem;
+  --texto-secundario: 0.9375rem;
 }
 
 @font-face {
@@ -131,8 +133,8 @@ h1, h2, h3, h4, h5, h6 {
   padding: 0.7rem 2rem;
   font-family: 'Dream-Orphans', sans-serif;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-size: 0.85rem;
+  letter-spacing: 0.09em;
+  font-size: var(--texto-secundario);
   text-decoration: none;
   border: 1px solid var(--azul-capablanca);
   color: var(--azul-capablanca);
@@ -210,8 +212,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .nav-link {
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  font-size: var(--texto-secundario);
 }
 
 /* ---------- Adaptaciones responsive ---------- */

@@ -1,7 +1,7 @@
 .miga-pan {
   justify-content: center;
   margin-bottom: 2.5rem;
-  font-size: 0.85rem;
+  font-size: var(--texto-pequeno);
 }
 
 .miga-pan a {
@@ -26,9 +26,9 @@
 
 .articulo__fecha {
   text-transform: uppercase;
-  letter-spacing: 0.16em;
-  font-size: 0.78rem;
-  color: var(--dorado);
+  letter-spacing: 0.08em;
+  font-size: var(--texto-pequeno);
+  color: var(--gris-suave);
   margin-bottom: 1rem;
 }
 
@@ -109,9 +109,9 @@
 }
 
 .articulo__etiqueta {
-  font-size: 0.75rem;
+  font-size: var(--texto-pequeno);
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   color: var(--azul-capablanca);
   border: 1px solid var(--linea);
   padding: 0.25rem 0.75rem;

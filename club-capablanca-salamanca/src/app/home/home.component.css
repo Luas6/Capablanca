@@ -18,8 +18,8 @@
 
 .hero__club {
   text-transform: uppercase;
-  letter-spacing: 0.3em;
-  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  font-size: clamp(var(--texto-secundario), 1.5vw, 1.05rem);
   color: var(--dorado-suave);
   margin-bottom: 1rem;
 }
@@ -108,8 +108,8 @@
 
 .dato__texto {
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  font-size: var(--texto-pequeno);
   color: var(--marfil);
   margin: 0;
 }
@@ -153,8 +153,8 @@
 
 .tarjeta-destacada__fecha {
   text-transform: uppercase;
-  letter-spacing: 0.16em;
-  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  font-size: var(--texto-pequeno);
   color: var(--gris-suave);
   margin-bottom: 0.8rem;
 }
