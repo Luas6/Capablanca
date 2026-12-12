@@ -385,11 +385,30 @@ function digest_(articles, unsubscribe) {
 }
 
 function page_(content) {
+  const styles = `
+    :root{color-scheme:light;--azul:#16305e;--dorado:#b08d3e;--marfil:#f5efe3;--tinta:#2c2a26}
+    *{box-sizing:border-box}
+    body{margin:0;padding:clamp(1rem,5vw,4rem) 1rem;background:var(--marfil);color:var(--tinta);font:1rem/1.6 system-ui,sans-serif}
+    main{max-width:38rem;margin-inline:auto;overflow:hidden;border:1px solid #d9cdb7;border-radius:1rem;background:#fffdf8;box-shadow:0 .75rem 2rem #16305e12}
+    header{padding:clamp(1.25rem,5vw,2.25rem);border-bottom:.25rem solid var(--dorado);background:var(--azul);color:var(--marfil)}
+    h1{max-width:24ch;margin:0;font:700 clamp(1.5rem,5vw,2.25rem)/1.2 Georgia,serif;text-wrap:balance}
+    .contenido{padding:clamp(1.25rem,5vw,2.25rem)}
+    .contenido > :first-child{margin-top:0}
+    .contenido > :last-child{margin-bottom:0}
+    form{display:grid;gap:.65rem;margin:1.25rem 0 0}
+    label{color:var(--azul);font-weight:650}
+    input[type=email]{width:100%;min-height:3rem;padding:.65rem .85rem;border:1px solid #8e8576;border-radius:.45rem;background:#fff;color:var(--tinta);font:inherit}
+    button{min-height:3rem;justify-self:start;margin-top:.25rem;padding:.65rem 1.15rem;border:1px solid var(--azul);border-radius:.45rem;background:var(--azul);color:var(--marfil);font:inherit;font-weight:700;cursor:pointer}
+    button:hover{background:#23477d}
+    :focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+    form + p{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #ded5c5;font-size:.875rem;overflow-wrap:anywhere}
+    @media(max-width:30rem){button{width:100%}}
+  `;
   return HtmlService.createHtmlOutput('<!doctype html><html lang="es"><head><meta charset="utf-8">' +
     '<meta name="referrer" content="no-referrer"><title>Noticias · Club Capablanca Salamanca</title>' +
-    '<style>body{font:1rem/1.5 system-ui,sans-serif;max-width:38rem;margin:3rem auto;padding:0 1rem}' +
-    'label,input,button{display:block}input,button{font:inherit;margin:.5rem 0;padding:.4rem}input{width:90%}</style>' +
-    '</head><body><main><h1>Noticias del Club Capablanca Salamanca</h1>' + content + '</main></body></html>')
+    '<style>' + styles + '</style></head><body><main>' +
+    '<header><h1>Noticias del Club Capablanca Salamanca</h1></header>' +
+    '<div class="contenido">' + content + '</div></main></body></html>')
     .setTitle('Noticias · Club Capablanca Salamanca').addMetaTag('viewport', 'width=device-width, initial-scale=1');
 }
 
