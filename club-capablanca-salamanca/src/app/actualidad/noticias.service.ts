@@ -37,7 +37,7 @@ export class NoticiasService {
         { texto: 'Lichess · Reproducir las 13 partidas del Mundial', url: 'https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn' }
       ],
       etiquetas: ['Mundial de ajedrez', 'Sindarov', 'Gukesh', 'Ginebra', '2026'],
-      categorias: ['Crónicas', 'Torneos', 'Individual', 'Destacado'],
+      categorias: [],
       partidas: [
         { blancas: 'Sindarov', apertura: 'Española, muro de Berlín', resultado: '½–½', marcador: '½–½' },
         { blancas: 'Gukesh', apertura: 'Sistema Londres', resultado: '½–½', marcador: '1–1' },
