@@ -24,4 +24,11 @@ describe('SuscripcionComponent', () => {
     expect(bloque.querySelector('a')?.getAttribute('href')).toBe(url);
     expect(bloque.querySelector('input')).toBeNull();
   });
+
+  it('ofrece un ancla estable y un título accesible para el bloque', () => {
+    const bloque = renderizar(url).querySelector('aside#suscripcion');
+    expect(bloque).not.toBeNull();
+    expect(bloque?.getAttribute('aria-labelledby')).toBe('suscripcion-titulo');
+    expect(bloque?.querySelector('h2#suscripcion-titulo')?.textContent).toContain('Capablanca');
+  });
 });
