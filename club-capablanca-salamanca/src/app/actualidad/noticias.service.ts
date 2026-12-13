@@ -26,7 +26,14 @@ export class NoticiasService {
         { texto: 'Chess-Results · Clasificación del campeonato por equipos', url: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=46&rd=5&SNode=S0' }
       ],
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', 'USAL', '2026/27'],
-      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado']
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado'],
+      imagenes: [
+        { url: 'assets/img/blog-equipos-2026-27-ronda-5/ronda-5.jpeg', textoAlternativo: 'Vista general de la sala con los jugadores ante los tableros', pie: 'La quinta ronda del campeonato por equipos de Salamanca, en juego.' },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-5/alvaro-ronda-5.jpeg', textoAlternativo: 'Álvaro Sánchez Sánchez durante su partida', pie: 'Álvaro abrió el marcador con unas tablas en el tercer tablero.', vertical: true },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-5/luis-ronda-5.jpeg', textoAlternativo: 'Luis Martín Mateos durante su partida', pie: 'Luis firmó tablas en el primer tablero.', vertical: true },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-5/saul-ronda-5.jpeg', textoAlternativo: 'Saúl Matías Jiménez durante su partida', pie: 'Saúl ganó en el segundo tablero y puso por delante al Capablanca.', vertical: true },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-5/miguel-ronda-5.jpeg', textoAlternativo: 'Miguel Gosálvez Mariño durante su partida', pie: 'La partida de Miguel en el cuarto tablero fue la última en terminar.', vertical: true }
+      ]
     },
     {
       id: 15,
