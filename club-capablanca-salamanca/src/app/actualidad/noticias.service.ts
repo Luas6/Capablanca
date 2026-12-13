@@ -8,6 +8,27 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 16,
+      slug: 'torneo-equipos-salamanca-2026-ronda-5-capablanca-usal',
+      titulo: 'El Capablanca empata 2–2 con la USAL y sigue invicto',
+      extracto: 'Las tablas de Álvaro y Luis y la victoria de Saúl pusieron al Capablanca por delante. El 2–2 final cortó la racha de cuatro victorias del líder.',
+      contenido: [
+        'El Capablanca empató 2–2 con la Universidad de Salamanca (USAL) el sábado 12 de diciembre, en la quinta ronda del campeonato por equipos de Salamanca. La USAL llegaba como líder y había ganado sus cuatro encuentros anteriores. El empate puso fin a esa racha y dejó al Capablanca una jornada más sin perder.',
+        'Álvaro Sánchez Sánchez fue el primero en terminar: firmó tablas con Iván Sanz Santo-Tomás en el tercer tablero. Después, Luis Martín Mateos empató con Rafael Matas Conde en el primero. Con dos partidas todavía en juego, el marcador estaba 1–1.',
+        'Saúl Matías Jiménez ganó a Emilio Emilov Chalev en el segundo tablero y puso al Capablanca por delante, 2–1. Todas las miradas quedaron en la partida de Miguel Gosálvez Mariño contra Esteban de Arriba Alberto, en el cuarto tablero. A Miguel le bastaban unas tablas para dar la victoria al equipo y estuvo cerca de conseguirlas, pero el punto acabó del lado de la USAL, que igualó el encuentro.',
+        'Tras cinco rondas, el Capablanca suma siete puntos de encuentro, con dos victorias y tres empates, y ocupa el cuarto puesto en la clasificación publicada por Chess-Results. La USAL conserva el liderato con nueve puntos.'
+      ],
+      fecha: '12 de diciembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Chess-Results · Resultados por tableros de la quinta ronda',
+      fuenteUrl: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=5&SNode=S0',
+      enlacesInteres: [
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos', url: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=46&rd=5&SNode=S0' }
+      ],
+      etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', 'USAL', '2026/27'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado']
+    },
+    {
       id: 15,
       slug: 'sindarov-campeon-mundial-ajedrez-2026-gukesh',
       titulo: 'Javokhir Sindarov, nuevo campeón del mundo de ajedrez tras vencer a Gukesh',
