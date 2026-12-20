@@ -8,6 +8,32 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 17,
+      slug: 'torneo-equipos-salamanca-2026-ronda-6-capablanca-bejar',
+      titulo: 'El Capablanca remonta, empata 2–2 en Béjar y sigue invicto',
+      extracto: 'Javier Ángel y Saúl ganaron las dos últimas partidas para sellar el 2–2 en El Búnker, la nueva sede del equipo bejarano.',
+      contenido: [
+        'El Capablanca se desplazó a Béjar el sábado 19 de diciembre para disputar la sexta ronda del campeonato por equipos de Salamanca. Antes de sentarse ante los tableros, los dos equipos compartieron una comida de confraternización. Después, el encuentro se jugó en «El Búnker», la nueva sede del equipo bejarano.',
+        'Béjar se adelantó en el tercer tablero, donde Agustín Hernández Castellano lanzó un ataque demoledor con las blancas y derrotó a Álvaro Sánchez Sánchez. Poco después, Ricardo Gil Turrión sumó el 2–0 ante José Ramón Martín Álvarez en el cuarto tablero, tras una larga batalla con enroques opuestos.',
+        'La reacción llegó en el segundo tablero. Saúl Matías Jiménez ganó una pieza en la apertura frente a César Yuste Prieto. César encontró algo de compensación, pero no pudo darle la vuelta a la partida. Saúl hizo valer su ventaja y recortó el marcador a 2–1.',
+        'El empate quedó en manos de Javier Ángel Sánchez Martín, que disputaba la partida más larga del encuentro frente a Eduardo Francés Rodríguez en el primer tablero. Con un peón de más, Javier Ángel siguió presionando hasta que un error de su rival en el final dejó a Eduardo en una posición perdedora. Javier Ángel aprovechó la ocasión y su victoria selló el 2–2.',
+        'Remontar un 2–0 fuera de casa ante otro equipo invicto deja un buen sabor de boca. Superado el ecuador de la competición, el Capablanca sigue sin perder: suma dos victorias y cuatro empates, con ocho puntos de encuentro y el cuarto puesto en la clasificación.'
+      ],
+      fecha: '19 de diciembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Chess-Results · Resultados por tableros de la sexta ronda',
+      fuenteUrl: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=6&SNode=S0',
+      enlacesInteres: [
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos tras la sexta ronda', url: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=46&rd=6&SNode=S0' }
+      ],
+      etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', 'Béjar', '2026/27'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado'],
+      imagenes: [
+        { url: 'assets/img/blog-equipos-2026-27-ronda-6/fotogrupal.jpeg', textoAlternativo: 'Foto de grupo de los equipos de Béjar y Capablanca', pie: 'Los dos equipos, juntos en la jornada del encuentro en Béjar.' },
+        { url: 'assets/img/blog-equipos-2026-27-ronda-6/JavierAngelpartida.jpeg', textoAlternativo: 'Javier Ángel Sánchez Martín durante su partida en Béjar', pie: 'Javier Ángel ganó la última partida de la jornada y selló el 2–2.' }
+      ]
+    },
+    {
       id: 16,
       slug: 'torneo-equipos-salamanca-2026-ronda-5-capablanca-usal',
       titulo: 'El Capablanca empata 2–2 con la USAL y sigue invicto',
