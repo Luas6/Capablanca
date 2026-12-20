@@ -17,14 +17,16 @@ export class NoticiasService {
         'Béjar se adelantó en el tercer tablero, donde Agustín Hernández Castellano lanzó un ataque demoledor con las blancas y derrotó a Álvaro Sánchez Sánchez. Poco después, Ricardo Gil Turrión sumó el 2–0 ante José Ramón Martín Álvarez en el cuarto tablero, tras una larga batalla con enroques opuestos.',
         'La reacción llegó en el segundo tablero. Saúl Matías Jiménez ganó una pieza en la apertura frente a César Yuste Prieto. César encontró algo de compensación, pero no pudo darle la vuelta a la partida. Saúl hizo valer su ventaja y recortó el marcador a 2–1.',
         'El empate quedó en manos de Javier Ángel Sánchez Martín, que disputaba la partida más larga del encuentro frente a Eduardo Francés Rodríguez en el primer tablero. Con un peón de más, Javier Ángel siguió presionando hasta que un error de su rival en el final dejó a Eduardo en una posición perdedora. Javier Ángel aprovechó la ocasión y su victoria selló el 2–2.',
-        'Remontar un 2–0 fuera de casa ante otro equipo invicto deja un buen sabor de boca. Superado el ecuador de la competición, el Capablanca sigue sin perder: suma dos victorias y cuatro empates, con ocho puntos de encuentro y el cuarto puesto en la clasificación.'
+        'Remontar un 2–0 fuera de casa ante otro equipo invicto deja un buen sabor de boca. Superado el ecuador de la competición, el Capablanca sigue sin perder: suma dos victorias y cuatro empates, con ocho puntos de encuentro y el cuarto puesto en la clasificación.',
+        'En los demás encuentros de la sexta ronda, Macondo venció 2½–1½ al Helmántica, la USAL se impuso 4–0 al Galledrez, Salamanca ganó 3½–½ a Alba de Tormes y Ateneo y Alcaraván empataron 2–2.'
       ],
       fecha: '19 de diciembre de 2026',
       autor: 'Club de Ajedrez Capablanca Salamanca',
       fuente: 'Chess-Results · Resultados por tableros de la sexta ronda',
       fuenteUrl: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=3&rd=6&SNode=S0',
       enlacesInteres: [
-        { texto: 'Chess-Results · Clasificación del campeonato por equipos tras la sexta ronda', url: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=46&rd=6&SNode=S0' }
+        { texto: 'Chess-Results · Clasificación del campeonato por equipos tras la sexta ronda', url: 'https://s2.chess-results.com/tnr1543174.aspx?lan=2&art=46&rd=6&SNode=S0' },
+        { texto: 'Ajedrez Béjar · Facebook', url: 'https://www.facebook.com/ajedrezbejar/' }
       ],
       etiquetas: ['Ajedrez', 'Equipos', 'Salamanca', 'Béjar', '2026/27'],
       categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Por equipos', 'Destacado'],
