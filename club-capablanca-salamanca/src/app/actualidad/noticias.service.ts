@@ -8,6 +8,28 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 18,
+      slug: 'capablanca-torneo-navideno-ajedrez-barrio-oeste-2026',
+      titulo: 'El Capablanca participa en el Torneo Navideño del Barrio del Oeste',
+      extracto: 'Luis Martín Mateos, José Ramón Martín y Emilio Sánchez representaron al Capablanca en la categoría de adultos, que ganó Miguel Ángel Sánchez Quiroga.',
+      contenido: [
+        'Luis Martín Mateos, José Ramón Martín y Emilio Sánchez representaron al Club de Ajedrez Capablanca Salamanca en la categoría de adultos del Torneo Navideño de Ajedrez del Barrio del Oeste. La cita se celebró el martes 22 de diciembre en el Victoria Adrados (avenida de Villamayor, 55), con una categoría infantil y otra para adultos.',
+        'Enhorabuena a Miguel Ángel Sánchez Quiroga, que se llevó la victoria en la categoría de adultos.',
+        'Desde el Capablanca queremos dar las gracias al Barrio del Oeste, a su asociación vecinal ZOES y al Club de Ajedrez Macondo por organizar el torneo y seguir dando vida al ajedrez salmantino. Iniciativas así acercan el ajedrez al barrio y reúnen alrededor de los tableros a personas de distintas edades.'
+      ],
+      fecha: '22 de diciembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Cartel del Torneo Navideño de Ajedrez del Barrio del Oeste',
+      enlacesInteres: [
+        { texto: 'Mainchess · Torneo de adultos', url: 'https://play.mainchess.com/#!/public-tournaments/6b1be4fa88c9ea713aaa9e84' }
+      ],
+      etiquetas: ['Ajedrez', 'Navidad', 'Barrio del Oeste', 'Macondo', 'Salamanca'],
+      categorias: ['Crónicas', 'Torneos', 'Actualidad Salamanca', 'Individual'],
+      imagenes: [
+        { url: 'assets/img/blog-navideño-barrio-oeste-2026/cartel.jpg', textoAlternativo: 'Cartel del Torneo Navideño de Ajedrez del Barrio del Oeste', pie: 'Cartel del torneo navideño del Barrio del Oeste, con categorías infantil y de adultos.', vertical: true }
+      ]
+    },
+    {
       id: 17,
       slug: 'torneo-equipos-salamanca-2026-ronda-6-capablanca-bejar',
       titulo: 'El Capablanca remonta, empata 2–2 en Béjar y sigue invicto',
