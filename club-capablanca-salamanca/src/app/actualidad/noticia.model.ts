@@ -1,4 +1,4 @@
-export type CategoriaNoticia = 'Crónicas' | 'Torneos' | 'Éxitos' | 'Actualidad Salamanca' | 'Individual' | 'Por equipos' | 'Destacado';
+export type CategoriaNoticia = 'Crónicas' | 'Torneos' | 'Éxitos' | 'Actualidad Salamanca' | 'Actualidad de ajedrez' | 'Individual' | 'Por equipos' | 'Destacado';
 
 export interface Noticia {
   id: number;

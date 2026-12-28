@@ -12,7 +12,7 @@ export class ActualidadComponent {
   noticias: Noticia[];
   noticiasFiltradas: Noticia[];
   categoriaActiva: CategoriaNoticia | 'Todas' = 'Todas';
-  categorias: CategoriaNoticia[] = ['Crónicas', 'Torneos', 'Éxitos', 'Actualidad Salamanca', 'Individual', 'Por equipos', 'Destacado'];
+  categorias: CategoriaNoticia[] = ['Crónicas', 'Torneos', 'Éxitos', 'Actualidad Salamanca', 'Actualidad de ajedrez', 'Individual', 'Por equipos', 'Destacado'];
 
   constructor(private noticiasService: NoticiasService, private route: ActivatedRoute, private router: Router) {
     this.noticias = this.noticiasService.obtenerNoticias();

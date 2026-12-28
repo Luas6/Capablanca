@@ -8,6 +8,36 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 19,
+      slug: 'pranav-campeon-mundial-rapidas-ajedrez-2026',
+      titulo: 'Pranav se proclama campeón del mundo de rápidas en Estambul',
+      extracto: 'El gran maestro indio, de 20 años, derrotó a Praggnanandhaa en la última ronda y ganó el Mundial invicto, con 10 puntos de 13.',
+      contenido: [
+        'V. Pranav se proclamó campeón del mundo de ajedrez rápido el 28 de diciembre de 2026 en Estambul (Turquía). El gran maestro indio de 20 años terminó como líder en solitario con 10 puntos de 13: siete victorias, seis tablas y ninguna derrota. Es el segundo jugador indio en ganar el título de la categoría abierta, después de Viswanathan Anand.',
+        'En Salamanca ya tuvimos la oportunidad de ver de cerca el juego de Pranav. En octubre de 2025 ganó el Magistral del VIII Festival Internacional «Salamanca, cuna del ajedrez moderno», disputado en el Centro Internacional del Español. Sumó 8½ puntos de 10 y acabó por delante de Ruslan Ponomariov, que también fue uno de sus rivales en Estambul.',
+        'El Mundial de rápidas se disputó del 26 al 28 de diciembre en el WOW Istanbul Hotel & Convention Center. La categoría abierta se jugó a 13 rondas por sistema suizo, sin eliminación directa: cada jugador disponía de 15 minutos para toda la partida, más 10 segundos por jugada desde la primera.',
+        'Pranav ganó sus tres últimas partidas, contra Ruslan Ponomariov, Bu Xiangzhi y Rameshbabu Praggnanandhaa. Los dos indios llegaron a la ronda 13 con nueve puntos. Con blancas, Pranav planteó la variante del avance de la defensa francesa y acabó imponiéndose en 48 jugadas: en el final de torres, llevó el rey hasta f7 para apoyar el avance de su peón pasado.',
+        'En el primer tablero, Magnus Carlsen, campeón de la edición anterior, hizo tablas con Nodirbek Abdusattorov. Una victoria le habría permitido alcanzar a Pranav y forzar un desempate por el título. Carlsen acabó segundo y Alexey Sarana tercero por criterios de desempate, ambos con 9½ puntos, la misma puntuación que otros cuatro jugadores.',
+        'En la categoría femenina, la china Lei Tingjie se llevó el oro con 9 puntos de 11 tras vencer a Kateryna Lagno en la última ronda. El Mundial de blitz o relámpago es una competición aparte: está programado para el 29 y 30 de diciembre en la misma sede, a 3 minutos por jugador más 2 segundos por jugada.'
+      ],
+      fecha: '28 de diciembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Chess.com · Crónica de los títulos mundiales de Pranav y Lei Tingjie',
+      fuenteUrl: 'https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships',
+      enlacesInteres: [
+        { texto: 'FIDE · Sede, fechas y formato del Mundial', url: 'https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year' },
+        { texto: 'Lichess · Última ronda de rápidas: Pranav contra Praggnanandhaa', url: 'https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-13/QPqdheug' },
+        { texto: 'Lichess · Primera ronda del Mundial de blitz', url: 'https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-1/vHMreyUz' },
+        { texto: 'Alumni USAL · La victoria de Pranav en el Magistral de Salamanca de 2025', url: 'https://alumni.usal.es/pranav-venkatesh-gran-vencedor-salamanca/' },
+        { texto: 'FIDE en Flickr · Fotografía original de Pranav en Estambul', url: 'https://www.flickr.com/photos/fide/55732215904/' }
+      ],
+      etiquetas: ['Actualidad de ajedrez'],
+      categorias: ['Actualidad de ajedrez'],
+      imagenes: [
+        { url: 'assets/img/pranav-mundial-rapidas-2026/pranav-estambul-2026.jpg', textoAlternativo: 'Pranav Venkatesh concentrado ante el tablero durante el Mundial de rápidas en Estambul', pie: 'Pranav en la última jornada del Mundial de rápidas de Estambul, el 28 de diciembre de 2026. Foto: FIDE / Michal Walusza.' }
+      ]
+    },
+    {
       id: 18,
       slug: 'capablanca-torneo-navideno-ajedrez-barrio-oeste-2026',
       titulo: 'El Capablanca participa en el Torneo Navideño del Barrio del Oeste',
