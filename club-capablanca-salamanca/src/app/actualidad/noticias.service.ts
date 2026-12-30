@@ -8,6 +8,41 @@ export class NoticiasService {
 
   private noticias: Noticia[] = [
     {
+      id: 20,
+      slug: 'magnus-carlsen-campeon-mundial-blitz-ajedrez-2026',
+      titulo: 'Carlsen gana su décimo Mundial de blitz y Bodhana Sivanandan logra la plata con 11 años',
+      extracto: 'Carlsen venció a Ediz Gürel en la final de Estambul. En el Mundial femenino, Bodhana Sivanandan fue subcampeona tras jugar en noviembre el Magistral de Salamanca.',
+      contenido: [
+        'Magnus Carlsen se proclamó campeón del mundo de ajedrez relámpago el 30 de diciembre de 2026 tras vencer al turco Ediz Gürel por 2½–½ en la final. El torneo se disputó los días 29 y 30 de diciembre en el WOW Istanbul Hotel & Convention Center, en Estambul (Turquía), la misma sede donde V. Pranav había ganado el Mundial de rápidas. En el blitz, cada jugador disponía de tres minutos para toda la partida, más dos segundos por jugada.',
+        'La categoría abierta tuvo dos fases. La primera fue un suizo de 19 rondas del que salieron los cuatro semifinalistas. El estadounidense Hans Niemann, cuya rivalidad con Carlsen se remonta a 2022, terminó primero con 15 puntos de 19. Carlsen fue segundo con 14, y el chino Yu Yangyi y el turco Ediz Gürel sumaron 13½ cada uno: el desempate situó a Yu tercero y a Gürel cuarto. Carlsen y Niemann hicieron tablas en su enfrentamiento directo de la ronda 13.',
+        'En semifinales se cruzaron el primero con el cuarto y el segundo con el tercero. Gürel, que jugaba en casa, eliminó a Niemann por 2½–½ tras ganar dos partidas y empatar una. Carlsen y Yu Yangyi hicieron tablas en las cuatro partidas reglamentarias. El noruego ganó con negras el armagedón, una partida de desempate en la que le habrían bastado las tablas para pasar a la final.',
+        'En la final, Gürel puso en apuros a Carlsen en la primera partida, pero perdió por tiempo. El noruego ganó también la segunda, esta vez con negras, y aseguró el título con unas tablas en la tercera. El 2½–½ hizo innecesaria la cuarta partida y le dio a Carlsen su décimo Mundial de blitz.',
+        'Con solo 11 años, la inglesa Bodhana Sivanandan se colgó la plata en su debut en el Mundial femenino de blitz. Terminó segunda en el suizo con 11½ puntos de 15 y derrotó a la china Lu Miaoyi por 2½–½ en semifinales. En la final, Zhu Jiner se impuso por 3–1.',
+        'En Salamanca tuvimos la suerte de verla jugar en persona en noviembre, en el IX Magistral «Salamanca, cuna del ajedrez moderno». Allí, en el Centro Internacional del Español, quedó cuarta con 3½ puntos de 10 y ganó tres partidas.'
+      ],
+      fecha: '30 de diciembre de 2026',
+      autor: 'Club de Ajedrez Capablanca Salamanca',
+      fuente: 'Chess.com · Crónica del Mundial de blitz de Estambul',
+      fuenteUrl: 'https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships',
+      enlacesInteres: [
+        { texto: 'FIDE · Sede, fechas y formato del Mundial', url: 'https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/' },
+        { texto: 'Lichess · Última ronda de la fase suiza', url: 'https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-19/yZOMa3Si' },
+        { texto: 'Lichess · Partidas de las semifinales', url: 'https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-2-open/semi-finals/CovD9SWa' },
+        { texto: 'Lichess · Final entre Carlsen y Gürel', url: 'https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-2-open/finals/dYHvKHhl' },
+        { texto: 'Federación Inglesa de Ajedrez · La plata de Bodhana Sivanandan', url: 'https://www.englishchess.org.uk/bodhana-sivanandan-world-blitz-silver/' },
+        { texto: 'La Gaceta de Salamanca · Bodhana Sivanandan en el Magistral', url: 'https://www.lagacetadesalamanca.es/deportes/bodhana-sivanandan-nina-prodigio-salamanca-20261007112410-nt.html' },
+        { texto: 'ChessBase · Resultados del Magistral de Salamanca', url: 'https://en.chessbase.com/post/salamanca-festival-2026-final' },
+        { texto: 'FIDE en Flickr · Fotografía de Carlsen y Gürel', url: 'https://www.flickr.com/photos/fide/55735297299/' },
+        { texto: 'FIDE en Flickr · Fotografía de Bodhana Sivanandan', url: 'https://www.flickr.com/photos/fide/55735219056/' }
+      ],
+      etiquetas: ['Actualidad de ajedrez'],
+      categorias: ['Actualidad de ajedrez'],
+      imagenes: [
+        { url: 'assets/img/carlsen-mundial-blitz-2026/carlsen-gurel-estambul.jpg', textoAlternativo: 'Magnus Carlsen y Ediz Gürel se estrechan la mano ante el tablero en Estambul', pie: 'Magnus Carlsen y Ediz Gürel en la final del Mundial de blitz de Estambul. Foto: FIDE / Michal Walusza.' },
+        { url: 'assets/img/carlsen-mundial-blitz-2026/bodhana-sivanandan-estambul.jpg', textoAlternativo: 'Bodhana Sivanandan ante el tablero en el Mundial femenino de blitz de Estambul', pie: 'Bodhana Sivanandan en la última jornada del Mundial femenino de blitz, donde ganó la plata con 11 años. Foto: FIDE / Michal Walusza.' }
+      ]
+    },
+    {
       id: 19,
       slug: 'pranav-campeon-mundial-rapidas-ajedrez-2026',
       titulo: 'Pranav se proclama campeón del mundo de rápidas en Estambul',
